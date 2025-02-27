@@ -18,3 +18,4 @@ C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Deb
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.pdb
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\ref\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.sourcelink.json
