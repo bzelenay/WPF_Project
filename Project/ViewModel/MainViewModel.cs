@@ -37,7 +37,7 @@ namespace Project.ViewModel
              new TourViewModel(new Tour {
                  Name = "Stadlberg",
                  General = "Info zum Stadlberg",
-                 ImagePath = "Images/stadlberg.png",
+                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\stadlberg.png",
                  Misc = "Weitere Infos",
                  Length = 5.0,
                  Logs = new List<TourLog>
@@ -48,7 +48,7 @@ namespace Project.ViewModel
              new TourViewModel(new Tour {
                  Name = "Rax",
                  General = "Info zur Rax",
-                 ImagePath = "Images/rax.png",
+                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\rax.png",
                  Misc = "Weitere Infos",
                  Length = 7.0,
                  Logs = new List<TourLog>
@@ -59,7 +59,7 @@ namespace Project.ViewModel
              new TourViewModel(new Tour {
                  Name = "Dopplerhütte",
                  General = "Info zur Dopplerhütte",
-                 ImagePath = "Images/doppler.png",
+                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\dopplerhuette.png",
                  Misc = "Weitere Infos",
                  Length = 3.5,
                  Logs = new List<TourLog>
