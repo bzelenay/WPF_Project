@@ -1,0 +1,65 @@
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\bin\Debug\net8.0-windows\Project.exe
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\bin\Debug\net8.0-windows\Project.deps.json
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\bin\Debug\net8.0-windows\Project.runtimeconfig.json
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\bin\Debug\net8.0-windows\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\bin\Debug\net8.0-windows\Project.pdb
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.cache
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.lref
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.g.resources
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.AssemblyInfoInputs.cache
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.AssemblyInfo.cs
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.csproj.CoreCompileInputs.cache
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\refint\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.pdb
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\ref\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Project.sourcelink.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\bin\Debug\net8.0-windows\Project.exe
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\bin\Debug\net8.0-windows\Project.deps.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\bin\Debug\net8.0-windows\Project.runtimeconfig.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\bin\Debug\net8.0-windows\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\bin\Debug\net8.0-windows\Project.pdb
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.lref
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.g.resources
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.AssemblyInfoInputs.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.AssemblyInfo.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.csproj.CoreCompileInputs.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.sourcelink.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\refint\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.pdb
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWEN\Project\obj\Debug\net8.0-windows\ref\Project.dll
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.exe
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.deps.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.runtimeconfig.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.pdb
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.lref
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\App.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.g.resources
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.AssemblyInfoInputs.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.AssemblyInfo.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.csproj.CoreCompileInputs.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.sourcelink.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\refint\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.pdb
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\ref\Project.dll

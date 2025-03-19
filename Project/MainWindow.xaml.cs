@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using Project.ViewModel;
+using System.ComponentModel;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,11 +21,14 @@ namespace Project
         public MainWindow()
         {
             InitializeComponent();
+            MainViewModel vm = new MainViewModel();
+            DataContext = vm;
         }
 
         private void TabControl_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
 
         }
+       // public event PropertyChangedEventHandler? PropertyChanged;
     }
 }

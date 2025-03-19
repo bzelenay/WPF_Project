@@ -6,9 +6,7 @@
         xmlns:local="clr-namespace:Project"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800" MinHeight="300" MinWidth="500">
-    <Window.DataContext>
-        <local:MainViewModel />
-    </Window.DataContext>
+    
 
     <DockPanel LastChildFill="True">
 
@@ -54,13 +52,17 @@
             <!-- Left: List of Tours and Buttons -->
             <TabControl Grid.Column="0" Grid.Row="0" Grid.RowSpan="2">
                 <TabItem Header="Tours">
-                    <ListBox HorizontalContentAlignment="Stretch">
-                        <Button Command="{Binding Routes[Stadlberg]}" Background="White" Content="Stadlberg" BorderThickness="0" />
-                        <Button Command="{Binding Routes[Rax]}" Background="White" Content="Rax" BorderThickness="0"/>
-                        <Button Command="{Binding Routes[Dopplerhütte]}" Background="White" Content="Dopplerhütte" BorderThickness="0"/>
+                    <ListBox ItemsSource="{Binding Tours}" SelectedItem="{Binding SelectedTour}" 
+                             HorizontalContentAlignment="Stretch">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}" Padding="5"/>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
                     </ListBox>
                 </TabItem>
             </TabControl>
+
             <Grid Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" Margin="0,0,5,0">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*"/>
@@ -68,28 +70,36 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="1">+</Button>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="2">-</Button>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="3">...</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="1">+</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="2">-</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="3">...</Button>
             </Grid>
 
             <!-- Right: Details Panel -->
             <TabControl Grid.Column="1">
-                <TabItem Header="General">
-                    <TextBlock Text="{Binding Output}" TextWrapping="Wrap"/>
+                <TabItem Header="Misc">
+                    <TextBlock Text="{Binding SelectedTour.Misc}" TextWrapping="Wrap" Margin="0,10,0,0"/>
                 </TabItem>
-                <TabItem Header="Route"/>
-                <TabItem Header="Misc"/>
+                <TabItem Header="General">
+                    <TextBlock Text="{Binding SelectedTour.General }" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                </TabItem>
+                <TabItem Header="Route">
+                    <Image Source="{Binding SelectedTour.ImagePath}"  Height="100" Margin="0,10,0,0"/>
+                </TabItem>
+                
             </TabControl>
 
             <!-- Logs Section -->
             <TabControl Grid.Column="1" Grid.Row="1">
                 <TabItem Header="Logs">
-                    <DataGrid>
+                    <DataGrid ItemsSource="{Binding SelectedTour.Logs}" AutoGenerateColumns="False">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="Date" Width="*"/>
-                            <DataGridTextColumn Header="Duration" Width="*"/>
-                            <DataGridTextColumn Header="Distance" Width="*"/>
+                            <DataGridTextColumn Header="Date" Binding="{Binding Date, StringFormat=d}" Width="*"/>
+                            <DataGridTextColumn Header="Duration" Binding="{Binding Duration}" Width="*"/>
+                            <DataGridTextColumn Header="Distance" Binding="{Binding Distance}" Width="*"/>
                         </DataGrid.Columns>
                     </DataGrid>
                 </TabItem>
@@ -101,9 +111,12 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="1">+</Button>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="2">-</Button>
-                <Button Width="25" Height="20" VerticalAlignment="Top" Grid.Column="3">...</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="1">+</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="2">-</Button>
+                <Button Command="" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="3">...</Button>
             </Grid>
         </Grid>
     </DockPanel>
