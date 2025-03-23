@@ -64,3 +64,8 @@ C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-wi
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\ref\Project.dll
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\App.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\SearchBarView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\SearchBarView.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\MenuBarView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\MenuBarView.g.cs
