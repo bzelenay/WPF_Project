@@ -34,46 +34,55 @@ namespace Project.ViewModel
 
 
             // Beispieldaten erstellen
-            Tours = new ObservableCollection<TourViewModel>
-         {
-             new TourViewModel(new Tour {
-                 Name = "Stadlberg",
-                 General = "Info zum Stadlberg",
-                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\stadlberg.png",
-                 Misc = "Weitere Infos",
-                 Length = 5.0,
-                 Logs = new List<TourLog>
-                 {
-                     new TourLog { Date = DateTime.Now.AddDays(-1), Duration = TimeSpan.FromHours(1), Distance = 2.0 }
-                 }
-             }),
-             new TourViewModel(new Tour {
-                 Name = "Rax",
-                 General = "Info zur Rax",
-                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\rax.png",
-                 Misc = "Weitere Infos",
-                 Length = 7.0,
-                 Logs = new List<TourLog>
-                 {
-                     new TourLog { Date = DateTime.Now.AddDays(-1), Duration = TimeSpan.FromHours(1), Distance = 3.0 }
-                 }
-             }),
-             new TourViewModel(new Tour {
-                 Name = "Dopplerhütte",
-                 General = "Info zur Dopplerhütte",
-                 ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\dopplerhuette.png",
-                 Misc = "Weitere Infos",
-                 Length = 3.5,
-                 Logs = new List<TourLog>
-                 {
-                     new TourLog { Date = DateTime.Now.AddDays(-1), Duration = TimeSpan.FromHours(1), Distance = 22.0 },
-                     new TourLog { Date = DateTime.Now.AddDays(-1), Duration = TimeSpan.FromHours(1), Distance = 1.0 }
-                 }
-                
-             })
-         };
+        Tours = new ObservableCollection<TourViewModel>
+        {
+            new TourViewModel(new Tour {
+                Name = "Stadlberg",
+                TourDescription = "Beautiful alpine hiking trail in Lower Austria.",
+                From = "Vienna",
+                To = "Stadlberg",
+                TransportType = "Hiking",
+                TourDistance = 12.5,
+                EstimatedTime = TimeSpan.FromHours(4),
+                RouteInformation = "C:\\Images\\stadlberg_map.png",
+                Logs = new List<TourLog>
+                {
+                    new TourLog { DateTime = DateTime.Now.AddDays(-3), Comment = "Great weather", Difficulty = "Medium", TotalDistance = 12.5, TotalTime = TimeSpan.FromHours(4), Rating = 5 }
+                }
+            }),
+            new TourViewModel(new Tour {
+                Name = "Rax",
+                TourDescription = "Popular mountain trail with cable car access.",
+                From = "Reichenau",
+                To = "Rax Plateau",
+                TransportType = "Hiking and cable car",
+                TourDistance = 9.0,
+                EstimatedTime = TimeSpan.FromHours(3),
+                RouteInformation = "C:\\Images\\rax_map.png",
+                Logs = new List<TourLog>
+                {
+                    new TourLog { DateTime = DateTime.Now.AddDays(-7), Comment = "Foggy start but cleared up.", Difficulty = "Easy", TotalDistance = 9.0, TotalTime = TimeSpan.FromHours(3), Rating = 4 }
+                }
+            }),
+            new TourViewModel(new Tour {
+                Name = "Dopplerhütte",
+                TourDescription = "Cycling route through forest paths.",
+                From = "Vienna",
+                To = "Dopplerhütte",
+                TransportType = "Cycling",
+                TourDistance = 22.0,
+                EstimatedTime = TimeSpan.FromHours(2),
+                RouteInformation = "C:\\Images\\dopplerhuette_map.png",
+                Logs = new List<TourLog>
+                {
+                    new TourLog { DateTime = DateTime.Now.AddDays(-2), Comment = "Challenging uphill", Difficulty = "Hard", TotalDistance = 22.0, TotalTime = TimeSpan.FromHours(2), Rating = 5 },
+                    new TourLog { DateTime = DateTime.Now.AddDays(-1), Comment = "Quick ride!", Difficulty = "Medium", TotalDistance = 22.0, TotalTime = TimeSpan.FromHours(1.5), Rating = 4 }
+                }
+            })
+        };
 
-                SelectedTour = Tours.FirstOrDefault();
+
+            SelectedTour = Tours.FirstOrDefault();
 
         }
         private void DeleteSelectedTour()
@@ -81,7 +90,6 @@ namespace Project.ViewModel
             if (SelectedTour != null)
             {
                 Tours.Remove(SelectedTour);
-                SelectedTour = Tours.FirstOrDefault();
             }
         }
 

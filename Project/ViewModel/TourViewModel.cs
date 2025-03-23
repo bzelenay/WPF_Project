@@ -34,6 +34,7 @@ namespace Project.ViewModel
         {
             if (SelectedLog != null)
             {
+                _tour.Logs.Remove(SelectedLog);
                 Logs.Remove(SelectedLog);
                 SelectedLog = null;
             }
@@ -41,76 +42,18 @@ namespace Project.ViewModel
 
         public TourViewModel(Tour tour)
         {
-            _tour = tour;
+            _tour = tour ?? throw new ArgumentNullException(nameof(tour));
             Logs = new ObservableCollection<TourLog>(_tour.Logs);
         }
 
-        public string Name
-        {
-            get => _tour.Name;
-            set
-            {
-                if (_tour.Name != value)
-                {
-                    _tour.Name = value;
-                    OnPropertyChanged();
-                }
-            }
-        }
-
-        public string General
-        {
-            get => _tour.General;
-            set
-            {
-                if (_tour.General != value)
-                {
-                    _tour.General = value;
-                    OnPropertyChanged();
-                }
-            }
-        }
-
-        public string ImagePath
-        {
-            get => _tour.ImagePath;
-            set
-            {
-                if (_tour.ImagePath != value)
-                {
-                    _tour.ImagePath = value;
-                    OnPropertyChanged();
-                }
-            }
-        }
-
-        public string Misc
-        {
-            get => _tour.Misc;
-            set
-            {
-                if (_tour.Misc != value)
-                {
-                    _tour.Misc = value;
-                    OnPropertyChanged();
-                }
-            }
-        }
-
-        public double Length
-        {
-            get => _tour.Length;
-            set
-            {
-                if (_tour.Length != value)
-                {
-                    _tour.Length = value;
-                    OnPropertyChanged();
-                }
-            }
-        }
-
-        
-
+        public string Name { get => _tour.Name; set { _tour.Name = value; OnPropertyChanged(); } }
+        public string TourDescription { get => _tour.TourDescription; set { _tour.TourDescription = value; OnPropertyChanged(); } }
+        public string From { get => _tour.From; set { _tour.From = value; OnPropertyChanged(); } }
+        public string To { get => _tour.To; set { _tour.To = value; OnPropertyChanged(); } }
+        public string TransportType { get => _tour.TransportType; set { _tour.TransportType = value; OnPropertyChanged(); } }
+        public double TourDistance { get => _tour.TourDistance; set { _tour.TourDistance = value; OnPropertyChanged(); } }
+        public TimeSpan EstimatedTime { get => _tour.EstimatedTime; set { _tour.EstimatedTime = value; OnPropertyChanged(); } }
+        public string RouteInformation { get => _tour.RouteInformation; set { _tour.RouteInformation = value; OnPropertyChanged(); } }
     }
 }
+
