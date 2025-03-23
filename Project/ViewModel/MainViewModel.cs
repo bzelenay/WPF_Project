@@ -13,6 +13,9 @@ namespace Project.ViewModel
     {
         public ObservableCollection<TourViewModel> Tours { get; set; }
 
+        public ICommand DeleteTourCommand => new RelayCommand(_ => DeleteSelectedTour(), _ => SelectedTour != null);
+
+        
         private TourViewModel selectedTour;
         public TourViewModel SelectedTour
         {
@@ -26,7 +29,6 @@ namespace Project.ViewModel
                 }
             }
         }   
-
         public MainViewModel()
         {
 
@@ -74,6 +76,15 @@ namespace Project.ViewModel
                 SelectedTour = Tours.FirstOrDefault();
 
         }
+        private void DeleteSelectedTour()
+        {
+            if (SelectedTour != null)
+            {
+                Tours.Remove(SelectedTour);
+                SelectedTour = Tours.FirstOrDefault();
+            }
+        }
+
 
     }
 }

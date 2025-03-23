@@ -4,6 +4,7 @@ using System;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
+using System.Windows.Input;
 
 namespace Project.ViewModel
 {
@@ -12,6 +13,32 @@ namespace Project.ViewModel
     {
         private Tour _tour;
         public ObservableCollection<TourLog> Logs { get; set; }
+
+        private TourLog selectedLog;
+        public TourLog SelectedLog
+        {
+            get => selectedLog;
+            set
+            {
+                if (selectedLog != value)
+                {
+                    selectedLog = value;
+                    OnPropertyChanged();
+                }
+            }
+        }
+
+        public ICommand DeleteLogCommand => new RelayCommand(_ => DeleteSelectedLog(), _ => SelectedLog != null);
+
+        private void DeleteSelectedLog()
+        {
+            if (SelectedLog != null)
+            {
+                Logs.Remove(SelectedLog);
+                SelectedLog = null;
+            }
+        }
+
         public TourViewModel(Tour tour)
         {
             _tour = tour;

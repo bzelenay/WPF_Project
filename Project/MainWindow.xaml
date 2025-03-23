@@ -51,7 +51,7 @@
                 </Grid.ColumnDefinitions>
                 <Button Command="" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="1">+</Button>
-                <Button Command="" Width="25" Height="20" 
+                <Button Command="{Binding DeleteTourCommand}"  Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="2">-</Button>
                 <Button Command="" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="3">...</Button>
@@ -74,7 +74,7 @@
             <!-- Logs Section -->
             <TabControl Grid.Column="1" Grid.Row="1">
                 <TabItem Header="Logs">
-                    <DataGrid ItemsSource="{Binding SelectedTour.Logs}" AutoGenerateColumns="False">
+                    <DataGrid ItemsSource="{Binding SelectedTour.Logs}" SelectedItem="{Binding SelectedTour.SelectedLog}" AutoGenerateColumns="False">
                         <DataGrid.Columns>
                             <DataGridTextColumn Header="Date" Binding="{Binding Date, StringFormat=d}" Width="*"/>
                             <DataGridTextColumn Header="Duration" Binding="{Binding Duration}" Width="*"/>
@@ -92,7 +92,7 @@
                 </Grid.ColumnDefinitions>
                 <Button Command="" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="1">+</Button>
-                <Button Command="" Width="25" Height="20" 
+                <Button Command="{Binding SelectedTour.DeleteLogCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="2">-</Button>
                 <Button Command="" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="3">...</Button>
