@@ -49,7 +49,7 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
-                <Button Command="" Width="25" Height="20" 
+                <Button Command="{Binding AddTourCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="1">+</Button>
                 <Button Command="{Binding DeleteTourCommand}"  Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="2">-</Button>
