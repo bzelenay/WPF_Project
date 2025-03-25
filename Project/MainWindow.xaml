@@ -102,7 +102,7 @@
             <!-- Logs Section -->
             <TabControl Grid.Column="1" Grid.Row="1">
                 <TabItem Header="Logs">
-                    <DataGrid ItemsSource="{Binding SelectedTour.Logs}" SelectedItem="{Binding SelectedTour.SelectedLog}" AutoGenerateColumns="False">
+                    <DataGrid ItemsSource="{Binding SelectedTour.Logs}" SelectedItem="{Binding SelectedTour.SelectedLog}" AutoGenerateColumns="False" CanUserAddRows="False">
                         <DataGrid.Columns>
                             <DataGridTextColumn Header="Date/Time" Binding="{Binding DateTime, StringFormat=g}" Width="*"/>
                             <DataGridTextColumn Header="Comment" Binding="{Binding Comment}" Width="*"/>
@@ -122,12 +122,11 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
-                <Button Command="" Width="25" Height="20" 
-                        VerticalAlignment="Top" Grid.Column="1">+</Button>
+                <Label Grid.Column="1" Content="Modify by Doubleclick" FontStyle="Italic"/>
+                <Button Command="{Binding SelectedTour.AddLogCommand}" Width="25" Height="20" 
+                        VerticalAlignment="Top" Grid.Column="2">+</Button>
                 <Button Command="{Binding SelectedTour.DeleteLogCommand}" Width="25" Height="20" 
-                        VerticalAlignment="Top" Grid.Column="2">-</Button>
-                <Button Command="" Width="25" Height="20" 
-                        VerticalAlignment="Top" Grid.Column="3">...</Button>
+                        VerticalAlignment="Top" Grid.Column="3">-</Button>
             </Grid>
         </Grid>
     </DockPanel>

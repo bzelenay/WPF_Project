@@ -23,7 +23,7 @@ namespace Project
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\stadlberg.png",
                 Logs = new List<TourLog>
                 {
-                    new TourLog { DateTime = DateTime.Now.AddDays(-3), Comment = "Great weather", Difficulty = "Medium", TotalDistance = 12.5, TotalTime = TimeSpan.FromHours(4), Rating = 5 }
+                    new TourLog { DateTime = DateTime.Now.AddDays(-3).ToString(), Comment = "Great weather", Difficulty = "Medium", TotalDistance = "12.5", TotalTime = TimeSpan.FromHours(4).ToString(), Rating = "5" }
                 }
             }),
             new TourViewModel(new Tour {
@@ -37,7 +37,7 @@ namespace Project
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\rax.png",
                 Logs = new List<TourLog>
                 {
-                    new TourLog { DateTime = DateTime.Now.AddDays(-7), Comment = "Foggy start but cleared up.", Difficulty = "Easy", TotalDistance = 9.0, TotalTime = TimeSpan.FromHours(3), Rating = 4 }
+                    new TourLog { DateTime = DateTime.Now.AddDays(-7).ToString(), Comment = "Foggy start but cleared up.", Difficulty = "Easy", TotalDistance = "9.0", TotalTime = TimeSpan.FromHours(3).ToString(), Rating = "4" }
                 }
             }),
             new TourViewModel(new Tour {
@@ -51,8 +51,8 @@ namespace Project
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\dopplerhuette.png",
                 Logs = new List<TourLog>
                 {
-                    new TourLog { DateTime = DateTime.Now.AddDays(-2), Comment = "Challenging uphill", Difficulty = "Hard", TotalDistance = 22.0, TotalTime = TimeSpan.FromHours(2), Rating = 5 },
-                    new TourLog { DateTime = DateTime.Now.AddDays(-1), Comment = "Quick ride!", Difficulty = "Medium", TotalDistance = 22.0, TotalTime = TimeSpan.FromHours(1.5), Rating = 4 }
+                    new TourLog { DateTime = DateTime.Now.AddDays(-2).ToString(), Comment = "Challenging uphill", Difficulty = "Hard", TotalDistance = "22.0", TotalTime = TimeSpan.FromHours(2).ToString(), Rating = "5" },
+                    new TourLog { DateTime = DateTime.Now.AddDays(-1).ToString(), Comment = "Quick ride!", Difficulty = "Medium", TotalDistance = "22.0", TotalTime = TimeSpan.FromHours(1.5).ToString(), Rating = "4" }
                 }
             })
         };

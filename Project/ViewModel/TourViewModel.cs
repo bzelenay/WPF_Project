@@ -1,5 +1,6 @@
 ﻿using Project.Model;
 using Project.MVVM;
+using Project.Views;
 using System;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
@@ -29,6 +30,11 @@ namespace Project.ViewModel
         }
 
         public ICommand DeleteLogCommand => new RelayCommand(_ => DeleteSelectedLog(), _ => SelectedLog != null);
+        public ICommand AddLogCommand => new RelayCommand(_ =>
+        {
+            var dialg = new AddLogView(Logs);
+            dialg.ShowDialog();
+        });
 
         private void DeleteSelectedLog()
         {
