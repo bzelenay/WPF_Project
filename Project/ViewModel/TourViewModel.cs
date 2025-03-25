@@ -44,6 +44,7 @@ namespace Project.ViewModel
         {
             _tour = tour ?? throw new ArgumentNullException(nameof(tour));
             Logs = new ObservableCollection<TourLog>(_tour.Logs);
+            SelectedLog = Logs.FirstOrDefault();
         }
 
         public string Name { get => _tour.Name; set { _tour.Name = value; OnPropertyChanged(); } }

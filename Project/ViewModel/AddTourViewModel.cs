@@ -105,11 +105,7 @@ namespace Project.ViewModel
                 TransportType = this.Transport,
                 TourDistance = this.Distance,
                 EstimatedTime = this.Time,
-                RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\Placeholder.png",
-                Logs = new List<TourLog>
-                {
-                    new TourLog { DateTime = DateTime.Now.AddDays(-3), Comment = "Great weather", Difficulty = "Medium", TotalDistance = 12.5, TotalTime = TimeSpan.FromHours(4), Rating = 5 }
-                }
+                RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\Placeholder.png"
             })
         );
             Close?.Invoke();
