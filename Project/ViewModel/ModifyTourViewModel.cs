@@ -106,6 +106,6 @@ namespace Project.ViewModel
             selectedTour.TourDistance = Distance;
             selectedTour.EstimatedTime = Time;
             Close?.Invoke();
-        });
+        }, _ => Name != string.Empty && Description != string.Empty);
     }
 }

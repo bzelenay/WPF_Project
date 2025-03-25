@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{253C329A-F891-4EAC-86F6-663B7DBEA49C}|ProjectTests\\ProjectTests.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\projecttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{253C329A-F891-4EAC-86F6-663B7DBEA49C}|ProjectTests\\ProjectTests.csproj|solutionrelative:projecttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\tourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\tourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253C329A-F891-4EAC-86F6-663B7DBEA49C}|ProjectTests\\ProjectTests.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\projecttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253C329A-F891-4EAC-86F6-663B7DBEA49C}|ProjectTests\\ProjectTests.csproj|solutionrelative:projecttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -25,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\toursoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\toursoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\theow\\documents\\informatik technikum sem 4\\swen\\project\\project\\model\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -110,7 +110,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -131,31 +131,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProjectTests.csproj",
-              "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
-              "RelativeDocumentMoniker": "ProjectTests\\ProjectTests.csproj",
-              "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
-              "RelativeToolTip": "ProjectTests\\ProjectTests.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-03-25T15:43:00.393Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UnitTest1.cs",
-              "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\UnitTest1.cs",
-              "RelativeDocumentMoniker": "ProjectTests\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\UnitTest1.cs",
-              "RelativeToolTip": "ProjectTests\\UnitTest1.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwCsAAABdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-25T15:42:50.878Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -194,31 +169,58 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "ModifyTourViewModel.cs",
               "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\ModifyTourViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\ModifyTourViewModel.cs",
               "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\ModifyTourViewModel.cs",
               "RelativeToolTip": "Project\\ViewModel\\ModifyTourViewModel.cs",
-              "ViewState": "AgIAAFIAAAAAAAAAAADwv18AAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAFIAAAAAAAAAAADwv2sAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-24T23:27:35.8Z"
+              "WhenOpened": "2025-03-24T23:27:35.8Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "AddTourViewModel.cs",
               "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\AddTourViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\AddTourViewModel.cs",
               "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\AddTourViewModel.cs",
               "RelativeToolTip": "Project\\ViewModel\\AddTourViewModel.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAqwGwAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwG8AAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-24T00:03:48.597Z"
+              "WhenOpened": "2025-03-24T00:03:48.597Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ProjectTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\UnitTest1.cs",
+              "RelativeToolTip": "ProjectTests\\UnitTest1.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCsAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:42:50.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectTests.csproj",
+              "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
+              "RelativeDocumentMoniker": "ProjectTests\\ProjectTests.csproj",
+              "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
+              "RelativeToolTip": "ProjectTests\\ProjectTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-25T15:43:00.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "ToursOC.cs",
               "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ToursOC.cs",
               "RelativeDocumentMoniker": "Project\\ToursOC.cs",
@@ -253,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Project\\MainWindow.xaml",
@@ -264,15 +266,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "TourViewModel.cs",
               "DocumentMoniker": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\TourViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\TourViewModel.cs",
               "ToolTip": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\ViewModel\\TourViewModel.cs",
               "RelativeToolTip": "Project\\ViewModel\\TourViewModel.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwC4AAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwC4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-19T11:52:03.694Z"
+              "WhenOpened": "2025-03-19T11:52:03.694Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -284,7 +287,8 @@
               "RelativeToolTip": "Project\\ViewModel\\MainViewModel.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-06T00:52:00.857Z"
+              "WhenOpened": "2025-03-06T00:52:00.857Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

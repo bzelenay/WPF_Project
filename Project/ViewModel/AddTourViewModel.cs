@@ -109,6 +109,6 @@ namespace Project.ViewModel
             })
         );
             Close?.Invoke();
-        });
+        }, _ => Name != string.Empty && Description != string.Empty);
     }
 }
