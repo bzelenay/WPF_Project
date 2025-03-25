@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\App.xaml
-4-1092737412
+51033357670
 
-15577461756
+17406846948
 198-556154604
-MainWindow.xaml;Views\AddTourView.xaml;Views\MenuBarView.xaml;Views\SearchBarView.xaml;
+MainWindow.xaml;Views\AddTourView.xaml;Views\MenuBarView.xaml;Views\ModifyTourView.xaml;Views\SearchBarView.xaml;
 
 False
 

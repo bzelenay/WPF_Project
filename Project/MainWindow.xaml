@@ -53,7 +53,7 @@
                         VerticalAlignment="Top" Grid.Column="1">+</Button>
                 <Button Command="{Binding DeleteTourCommand}"  Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="2">-</Button>
-                <Button Command="" Width="25" Height="20" 
+                <Button Command="{Binding ModifyTourCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="3">...</Button>
             </Grid>
 

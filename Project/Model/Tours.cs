@@ -13,8 +13,8 @@ namespace Project.Model
         public string From { get; set; }
         public string To { get; set; }
         public string TransportType { get; set; }
-        public double TourDistance { get; set; }
-        public TimeSpan EstimatedTime { get; set; }
+        public string TourDistance { get; set; }
+        public string EstimatedTime { get; set; }
         public string RouteInformation { get; set; }
 
         public List<TourLog> Logs { get; set; } = new List<TourLog>();

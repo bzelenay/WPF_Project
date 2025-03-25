@@ -21,8 +21,13 @@ namespace Project.ViewModel
             var dlg = new AddTourView();
             dlg.ShowDialog();
         });
+        public ICommand ModifyTourCommand => new RelayCommand(_ =>
+        {
+            var dilg = new ModifyTourView(SelectedTour);
+            dilg.ShowDialog();
+        }, _ => SelectedTour != null);
 
-        
+
         private TourViewModel selectedTour;
         public TourViewModel SelectedTour
         {

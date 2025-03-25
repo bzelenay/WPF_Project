@@ -18,8 +18,8 @@ namespace Project
                 From = "Vienna",
                 To = "Stadlberg",
                 TransportType = "Hiking",
-                TourDistance = 12.5,
-                EstimatedTime = TimeSpan.FromHours(4),
+                TourDistance = "12.5",
+                EstimatedTime = "4 Hours",
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\stadlberg.png",
                 Logs = new List<TourLog>
                 {
@@ -32,8 +32,8 @@ namespace Project
                 From = "Reichenau",
                 To = "Rax Plateau",
                 TransportType = "Hiking and cable car",
-                TourDistance = 9.0,
-                EstimatedTime = TimeSpan.FromHours(3),
+                TourDistance = "9.0",
+                EstimatedTime = "3 Hours",
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\rax.png",
                 Logs = new List<TourLog>
                 {
@@ -46,8 +46,8 @@ namespace Project
                 From = "Vienna",
                 To = "Dopplerhütte",
                 TransportType = "Cycling",
-                TourDistance = 22.0,
-                EstimatedTime = TimeSpan.FromHours(2),
+                TourDistance = "22.0",
+                EstimatedTime = "2 Hours",
                 RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\dopplerhuette.png",
                 Logs = new List<TourLog>
                 {

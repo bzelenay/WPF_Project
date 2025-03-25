@@ -51,8 +51,8 @@ namespace Project.ViewModel
         public string From { get => _tour.From; set { _tour.From = value; OnPropertyChanged(); } }
         public string To { get => _tour.To; set { _tour.To = value; OnPropertyChanged(); } }
         public string TransportType { get => _tour.TransportType; set { _tour.TransportType = value; OnPropertyChanged(); } }
-        public double TourDistance { get => _tour.TourDistance; set { _tour.TourDistance = value; OnPropertyChanged(); } }
-        public TimeSpan EstimatedTime { get => _tour.EstimatedTime; set { _tour.EstimatedTime = value; OnPropertyChanged(); } }
+        public string TourDistance { get => _tour.TourDistance; set { _tour.TourDistance = value; OnPropertyChanged(); } }
+        public string EstimatedTime { get => _tour.EstimatedTime; set { _tour.EstimatedTime = value; OnPropertyChanged(); } }
         public string RouteInformation { get => _tour.RouteInformation; set { _tour.RouteInformation = value; OnPropertyChanged(); } }
     }
 }

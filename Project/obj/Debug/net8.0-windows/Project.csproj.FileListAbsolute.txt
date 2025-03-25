@@ -75,3 +75,5 @@ C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Deb
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\SearchBarView.baml
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\AddTourView.g.cs
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\AddTourView.baml
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\ModifyTourView.g.cs
+C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\ModifyTourView.baml
