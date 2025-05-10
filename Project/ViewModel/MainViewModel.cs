@@ -1,5 +1,5 @@
-﻿using Project.Model;
-using Project.MVVM;
+﻿using Project.Models;
+using Project.ViewModel.MVVM;
 using Project.ViewModel;
 using Project.Views;
 using System;

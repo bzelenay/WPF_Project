@@ -4,30 +4,32 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Project.Views;
-using Project.MVVM;
+using Project.ViewModel.MVVM;
 using System.Windows.Input;
-using Project.Model;
+using Project.Models;
 
 namespace Project.ViewModel
 {
     public class AddTourViewModel : ViewModelBase
     {
-        public AddTourViewModel() {
+        public AddTourViewModel()
+        {
             _name = string.Empty;
             _description = string.Empty;
             _from = string.Empty;
             _to = string.Empty;
             _transport = string.Empty;
-            _distance = string.Empty;
-            _time = string.Empty;
+            _distance = 0;
+            _time = 0;
         }
+
         private string _name;
         private string _description;
         private string _from;
         private string _to;
         private string _transport;
-        private string _distance;
-        private string _time;
+        private double _distance;
+        private double _time;
 
         public string Name
         {
@@ -74,7 +76,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string Distance
+        public double Distance
         {
             get => _distance;
             set
@@ -83,7 +85,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string Time
+        public double Time
         {
             get => _time;
             set
@@ -92,23 +94,25 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
+
         public Action? Close { get; set; }
+
         public ICommand AddCommand => new RelayCommand(_ =>
         {
-        ToursOC.AllTours.Add(
-            new TourViewModel(new Tour
-            {
-                Name = this.Name,
-                TourDescription = this.Description,
-                From = this.From,
-                To = this.To,
-                TransportType = this.Transport,
-                TourDistance = this.Distance,
-                EstimatedTime = this.Time,
-                RouteInformation = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\Placeholder.png"
-            })
-        );
+            ToursOC.AllTours.Add(
+                new TourViewModel(new Tour
+                {
+                    Name = this.Name,
+                    Description = this.Description,
+                    From = this.From,
+                    To = this.To,
+                    TransportType = this.Transport,
+                    Distance = this.Distance,
+                    EstimatedTime = this.Time,
+                    ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\Placeholder.png"
+                })
+            );
             Close?.Invoke();
-        }, _ => Name != string.Empty && Description != string.Empty);
+        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description));
     }
 }

@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj": {}
+    "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\ProjectTests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj": {
+    "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\ProjectTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
+        "projectUniqueName": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\ProjectTests.csproj",
         "projectName": "ProjectTests",
-        "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\ProjectTests.csproj",
-        "packagesPath": "C:\\Users\\theow\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\ProjectTests\\obj\\",
+        "projectPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\ProjectTests.csproj",
+        "packagesPath": "C:\\Users\\benja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\theow\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\benja\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -28,8 +32,8 @@
           "net8.0-windows7.0": {
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Project.csproj": {
-                "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Project.csproj"
+              "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj": {
+                "projectPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj"
               }
             }
           }
@@ -43,7 +47,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -86,21 +91,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Project.csproj": {
+    "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Project.csproj",
+        "projectUniqueName": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj",
         "projectName": "Project",
-        "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Project.csproj",
-        "packagesPath": "C:\\Users\\theow\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\obj\\",
+        "projectPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj",
+        "packagesPath": "C:\\Users\\benja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\theow\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\benja\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -125,7 +134,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -149,7 +159,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

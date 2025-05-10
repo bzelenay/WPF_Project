@@ -16,6 +16,9 @@
     <Compile Update="Views\MenuBarView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Views\ModifyTourLogView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Update="Views\ModifyTourView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
@@ -34,6 +37,9 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Views\MenuBarView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Views\ModifyTourLogView.xaml">
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Views\ModifyTourView.xaml">

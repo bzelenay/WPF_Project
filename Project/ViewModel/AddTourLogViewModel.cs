@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Project.MVVM;
+using Project.ViewModel.MVVM;
 using System.Windows.Input;
-using Project.Model;
+using Project.Models;
 using System.Collections.ObjectModel;
 
 namespace Project.ViewModel
@@ -15,19 +15,19 @@ namespace Project.ViewModel
         ObservableCollection<TourLog> tour;
         private string _dateTime;
         private string _comment;
-        private string _difficulty;
-        private string _distance;
-        private string _totalTime;
-        private string _rating;
+        private int _difficulty;
+        private double _distance;
+        private double _totalTime;
+        private int _rating;
         public AddTourLogViewModel(ObservableCollection<TourLog> tour)
         {
             this.tour = tour;
             _dateTime = string.Empty;
             _comment = string.Empty;
-            _difficulty = string.Empty;
-            _distance = string.Empty;
-            _totalTime = string.Empty;
-            _rating = string.Empty;
+            _difficulty = 0;
+            _distance = 0;
+            _totalTime = 0;
+            _rating = 0;
         }
         public Action? Close { get; set; }
         public ICommand AddCommand => new RelayCommand(_ =>
@@ -36,12 +36,12 @@ namespace Project.ViewModel
                 DateTime = this.DateTime,
                 Comment = this.Comment,
                 Difficulty = this.Difficulty,
-                TotalDistance = this.Distance,
+                TotalDistance = this.TotalDistance,
                 TotalTime = this.TotalTime,
                 Rating = this.Rating
             });
             Close?.Invoke();
-        }, _ => Rating != string.Empty && Comment != string.Empty);
+        }, _ => Rating != 0 && Comment != string.Empty);
 
 
         public string DateTime
@@ -62,7 +62,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string Difficulty
+        public int Difficulty
         {
             get => _difficulty;
             set
@@ -71,7 +71,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string Distance
+        public double TotalDistance
         {
             get => _distance;
             set
@@ -80,7 +80,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string TotalTime
+        public double TotalTime
         {
             get => _totalTime;
             set
@@ -89,7 +89,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public string Rating
+        public int Rating
         {
             get => _rating;
             set

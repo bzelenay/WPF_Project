@@ -79,3 +79,11 @@ C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Deb
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\ModifyTourView.baml
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\AddLogView.g.cs
 C:\Users\theow\Documents\Informatik Technikum Sem 4\Swen\Project\Project\obj\Debug\net8.0-windows\Views\AddLogView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\AddLogView.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\AddTourView.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\ModifyTourView.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\AddLogView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\AddTourView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\ModifyTourView.baml
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\ModifyTourLogView.g.cs
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Views\ModifyTourLogView.baml

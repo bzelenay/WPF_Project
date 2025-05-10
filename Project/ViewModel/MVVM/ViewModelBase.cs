@@ -6,7 +6,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Project.MVVM
+namespace Project.ViewModel.MVVM
 {
     public class ViewModelBase : INotifyPropertyChanged
     {

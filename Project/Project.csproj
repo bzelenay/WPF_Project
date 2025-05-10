@@ -25,4 +25,11 @@
     </None>
   </ItemGroup>
 
+
+  <ItemGroup>
+    <Folder Include="ViewModel\Commands\" />
+  </ItemGroup>
+
+
+
 </Project>
