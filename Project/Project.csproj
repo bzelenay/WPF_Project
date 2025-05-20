@@ -31,5 +31,10 @@
   </ItemGroup>
 
 
+  <ItemGroup>
+    <ProjectReference Include="..\Tourplanner.Models\TourPlanner.Models.csproj" />
+  </ItemGroup>
+
+
 
 </Project>

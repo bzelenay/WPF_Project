@@ -381,6 +381,9 @@
       "Project/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "TourPlanner.Models": "1.0.0"
+        },
         "compile": {
           "bin/placeholder/Project.dll": {}
         },
@@ -390,6 +393,16 @@
         "frameworkReferences": [
           "Microsoft.WindowsDesktop.App.WPF"
         ]
+      },
+      "TourPlanner.Models/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/TourPlanner.Models.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TourPlanner.Models.dll": {}
+        }
       }
     }
   },
@@ -988,6 +1001,11 @@
       "type": "project",
       "path": "../Project/Project.csproj",
       "msbuildProject": "../Project/Project.csproj"
+    },
+    "TourPlanner.Models/1.0.0": {
+      "type": "project",
+      "path": "../Tourplanner.Models/TourPlanner.Models.csproj",
+      "msbuildProject": "../Tourplanner.Models/TourPlanner.Models.csproj"
     }
   },
   "projectFileDependencyGroups": {
