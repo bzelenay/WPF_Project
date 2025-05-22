@@ -64,9 +64,6 @@ C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-wi
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.cache
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project_MarkupCompile.lref
-C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Tourplanner.Models.deps.json
-C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Tourplanner.Models.runtimeconfig.json
-C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Tourplanner.Models.exe
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.exe
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.deps.json
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\Project.runtimeconfig.json
@@ -94,3 +91,8 @@ C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-wi
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.pdb
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
 C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\obj\Debug\net8.0-windows\ref\Project.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\TourPlanner.BusinessLayer.deps.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\TourPlanner.BusinessLayer.runtimeconfig.json
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\TourPlanner.BusinessLayer.exe
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\TourPlanner.BusinessLayer.dll
+C:\Users\benja\Desktop\FH Technikum\SEM4\SWENprojekt\Project\bin\Debug\net8.0-windows\TourPlanner.BusinessLayer.pdb

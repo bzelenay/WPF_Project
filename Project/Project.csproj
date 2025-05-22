@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="ViewModel\MVVM\AsyncRelayCommand.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Remove="Images\doppler.png" />
   </ItemGroup>
 
@@ -32,6 +36,7 @@
 
 
   <ItemGroup>
+    <ProjectReference Include="..\TourPlanner.BusinessLayer\TourPlanner.BusinessLayer.csproj" />
     <ProjectReference Include="..\Tourplanner.Models\TourPlanner.Models.csproj" />
   </ItemGroup>
 

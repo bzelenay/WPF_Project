@@ -382,6 +382,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "TourPlanner.BusinessLayer": "1.0.0",
           "TourPlanner.Models": "1.0.0"
         },
         "compile": {
@@ -393,6 +394,19 @@
         "frameworkReferences": [
           "Microsoft.WindowsDesktop.App.WPF"
         ]
+      },
+      "TourPlanner.BusinessLayer/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "TourPlanner.Models": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/TourPlanner.BusinessLayer.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TourPlanner.BusinessLayer.dll": {}
+        }
       },
       "TourPlanner.Models/1.0.0": {
         "type": "project",
@@ -1001,6 +1015,11 @@
       "type": "project",
       "path": "../Project/Project.csproj",
       "msbuildProject": "../Project/Project.csproj"
+    },
+    "TourPlanner.BusinessLayer/1.0.0": {
+      "type": "project",
+      "path": "../TourPlanner.BusinessLayer/TourPlanner.BusinessLayer.csproj",
+      "msbuildProject": "../TourPlanner.BusinessLayer/TourPlanner.BusinessLayer.csproj"
     },
     "TourPlanner.Models/1.0.0": {
       "type": "project",
