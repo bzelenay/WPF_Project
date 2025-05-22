@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TourPlanner.BusinessLayer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af85ab08ea8bb3e7dd67b8c1719a388e961c2291")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb035e3e14abaf6b6b0b096e00d84858d243598b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TourPlanner.BusinessLayer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TourPlanner.BusinessLayer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

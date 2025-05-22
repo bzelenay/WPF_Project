@@ -10,21 +10,19 @@ namespace Project.Models
     {
         public List<Feature> Features { get; set; }
     }
-
     public class Feature
     {
-        public Geometry Geometry { get; set; }
+        public GeocodeGeometry Geometry { get; set; }
         public Properties Properties { get; set; }
     }
-
-    public class Geometry
+    public class GeocodeGeometry
     {
         public List<double> Coordinates { get; set; }
     }
-
     public class Properties
     {
         public string Label { get; set; }
     }
+
 
 }

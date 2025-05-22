@@ -32,8 +32,8 @@ namespace Project.ViewModel
         public ICommand DeleteLogCommand => new RelayCommand(_ => DeleteSelectedLog(), _ => SelectedLog != null);
         public ICommand AddLogCommand => new RelayCommand(_ =>
         {
-            var dialg = new AddLogView(Logs);
-            dialg.ShowDialog();
+            var dialg = new AddLogView(Logs);       // dont use this, somehow with navigator
+            dialg.ShowDialog();                     // just some minus points bc mvvm rules 
         });
 
         private void DeleteSelectedLog()

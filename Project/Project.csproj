@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="CodeFile1.cs" />
     <Compile Remove="ViewModel\MVVM\AsyncRelayCommand.cs" />
   </ItemGroup>
 

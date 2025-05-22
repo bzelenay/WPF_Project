@@ -19,12 +19,12 @@ namespace Project.ViewModel
         public ICommand AddTourCommand => new RelayCommand(_ =>
         {
             var dlg = new AddTourView();
-            dlg.ShowDialog();
+            dlg.ShowDialog();            // should be changed
         });
         public ICommand ModifyTourCommand => new RelayCommand(_ =>
         {
-            var dilg = new ModifyTourView(SelectedTour);
-            dilg.ShowDialog();
+            var dilg = new ModifyTourView(SelectedTour);        
+            dilg.ShowDialog()  ;        // should be changed
         }, _ => SelectedTour != null);
 
 

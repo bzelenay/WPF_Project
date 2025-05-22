@@ -5,6 +5,7 @@ using Project.Views;
 using Project.ViewModel.MVVM;
 using Project.Models;
 using Project.BusinessLayer;
+using System.Windows;
 
 namespace Project.ViewModel
 {
@@ -87,28 +88,32 @@ namespace Project.ViewModel
                 return;
             }
 
-            var directionsJson = await _directionsService.GetDirectionsAsync(
-                this.Transport, fromCoords, toCoords);
 
-            if (directionsJson == null)
+            DirectionsResponse? directions = await _directionsService.GetDirectionsAsync(this.Transport, fromCoords, toCoords);
+
+            if (directions == null || directions.Routes == null || directions.Routes.Count == 0)
             {
-                System.Windows.MessageBox.Show("Could not retrieve directions for this route.");
+                MessageBox.Show("Could not retrieve directions for this route.");
                 return;
             }
 
-            ToursOC.AllTours.Add(
-                new TourViewModel(new Tour
-                {
-                    Name = this.Name,
-                    Description = this.Description,
-                    From = this.From,
-                    To = this.To,
-                    TransportType = this.Transport,
-                    Distance = this.Distance,
-                    EstimatedTime = this.Time,
-                    ImagePath = "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Project\\Images\\Placeholder.png"
-                })
-            );
+            // pull out what you need directly from the typed model:
+            var summary = directions.Routes[0].Summary;
+            var distance = summary.Distance;   // meters
+            var duration = summary.Duration;   // seconds
+
+            // …and use those values when you create your Tour:
+            ToursOC.AllTours.Add(new TourViewModel(new Tour
+            {
+                Name = this.Name,
+                Description = this.Description,
+                From = this.From,
+                To = this.To,
+                TransportType = this.Transport,
+                Distance = distance / 1000.0,  // → km
+                EstimatedTime = duration / 60.0,    // → minutes
+                ImagePath = ""
+            }));
             Close?.Invoke();
         }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description));
     }

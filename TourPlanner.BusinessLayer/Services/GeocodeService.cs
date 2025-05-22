@@ -9,8 +9,8 @@ namespace Project.BusinessLayer
     public class GeocodeService
     {
         private readonly HttpClient _httpClient;
-        private const string ApiKey = "5b3ce3597851110001cf6248e166c81392fb46989925fca7856168ed";
-        private const string BaseUrl = "https://api.openrouteservice.org/geocode/search";
+        private const string ApiKey = "5b3ce3597851110001cf6248e166c81392fb46989925fca7856168ed";   // Kommt dann in die config
+        private const string BaseUrl = "https://api.openrouteservice.org/geocode/search";           // Kommt dann in die config
 
         public GeocodeService()
         {
