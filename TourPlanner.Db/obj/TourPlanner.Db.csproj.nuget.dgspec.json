@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\TourPlanner.Db\\TourPlanner.Db.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\TourPlanner.Db\\TourPlanner.Db.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\TourPlanner.Db\\TourPlanner.Db.csproj",
+        "projectName": "TourPlanner.Db",
+        "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\TourPlanner.Db\\TourPlanner.Db.csproj",
+        "packagesPath": "C:\\Users\\theow\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\TourPlanner.Db\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\theow\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\TourPlanner.Models.csproj": {
+                "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\TourPlanner.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\TourPlanner.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\TourPlanner.Models.csproj",
+        "projectName": "TourPlanner.Models",
+        "projectPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\TourPlanner.Models.csproj",
+        "packagesPath": "C:\\Users\\theow\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\theow\\Documents\\Informatik Technikum Sem 4\\Swen\\Project\\Tourplanner.Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\theow\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

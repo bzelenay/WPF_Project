@@ -5,11 +5,13 @@ VisualStudioVersion = 17.11.35222.181
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Project", "Project\Project.csproj", "{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTests", "ProjectTests\ProjectTests.csproj", "{253C329A-F891-4EAC-86F6-663B7DBEA49C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ProjectTests", "ProjectTests\ProjectTests.csproj", "{253C329A-F891-4EAC-86F6-663B7DBEA49C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TourPlanner.Models", "Tourplanner.Models\TourPlanner.Models.csproj", "{571BA541-DDBD-4523-A1D0-E8D281E16E3A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TourPlanner.Models", "Tourplanner.Models\TourPlanner.Models.csproj", "{571BA541-DDBD-4523-A1D0-E8D281E16E3A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TourPlanner.BusinessLayer", "TourPlanner.BusinessLayer\TourPlanner.BusinessLayer.csproj", "{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TourPlanner.BusinessLayer", "TourPlanner.BusinessLayer\TourPlanner.BusinessLayer.csproj", "{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TourPlanner.Db", "TourPlanner.Db\TourPlanner.Db.csproj", "{CFDFD95C-E16E-4178-B09C-20DF002148E6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFDFD95C-E16E-4178-B09C-20DF002148E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFDFD95C-E16E-4178-B09C-20DF002148E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFDFD95C-E16E-4178-B09C-20DF002148E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFDFD95C-E16E-4178-B09C-20DF002148E6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -3,36 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.businesslayer\\services\\geocodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|solutionrelative:tourplanner.businesslayer\\services\\geocodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.businesslayer\\services\\directionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|solutionrelative:tourplanner.businesslayer\\services\\directionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\directionsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\directionsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\geocoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\geocoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\tourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\tourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\modifytourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\directionsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\directionsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.businesslayer\\services\\geocodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|solutionrelative:tourplanner.businesslayer\\services\\geocodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\viewmodel\\addtourviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\geocoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\geocoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\viewmodel\\mvvm\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,16 +59,8 @@
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\views\\addlogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\views\\addtourview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\views\\addtourview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6034DFB0-1A6C-4A17-BCF8-CA0FB141F53E}|TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.businesslayer\\tourplanner.businesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -73,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\tourplanner.models\\tourlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{571BA541-DDBD-4523-A1D0-E8D281E16E3A}|Tourplanner.Models\\TourPlanner.Models.csproj|solutionrelative:tourplanner.models\\tourlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|solutionrelative:project\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ED35155A-8FD3-4A5E-8B81-99BFACAAD7EA}|Project\\Project.csproj|c:\\users\\benja\\desktop\\fh technikum\\sem4\\swenprojekt\\project\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -146,7 +146,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -169,12 +169,21 @@
               "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DirectionsService.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
+              "RelativeDocumentMoniker": "TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\DirectionsService.cs*",
+              "RelativeToolTip": "TourPlanner.BusinessLayer\\Services\\DirectionsService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:09:04.12Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "DirectionsResponse.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\DirectionsResponse.cs",
               "RelativeDocumentMoniker": "Tourplanner.Models\\DirectionsResponse.cs",
@@ -187,72 +196,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
+              "Title": "Tours.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\Tours.cs",
+              "RelativeDocumentMoniker": "Tourplanner.Models\\Tours.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\Tours.cs*",
+              "RelativeToolTip": "Tourplanner.Models\\Tours.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T15:36:33.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "TourViewModel.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\TourViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\TourViewModel.cs",
               "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\TourViewModel.cs",
               "RelativeToolTip": "Project\\ViewModel\\TourViewModel.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-20T19:49:42.345Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GeocodeResponse.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\GeocodeResponse.cs",
-              "RelativeDocumentMoniker": "Tourplanner.Models\\GeocodeResponse.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\GeocodeResponse.cs",
-              "RelativeToolTip": "Tourplanner.Models\\GeocodeResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-21T17:27:08.309Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DirectionsService.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
-              "RelativeDocumentMoniker": "TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
-              "RelativeToolTip": "TourPlanner.BusinessLayer\\Services\\DirectionsService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-22T07:09:04.12Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AddTourViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\AddTourViewModel.cs",
-              "RelativeDocumentMoniker": "Project\\ViewModel\\AddTourViewModel.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\AddTourViewModel.cs",
-              "RelativeToolTip": "Project\\ViewModel\\AddTourViewModel.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFEAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-24T00:03:48.597Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "GeocodeService.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
-              "RelativeDocumentMoniker": "TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
-              "RelativeToolTip": "TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAnwCsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-22T07:10:11.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "ModifyTourViewModel.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\ModifyTourViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\ModifyTourViewModel.cs",
@@ -265,20 +235,89 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "MainViewModel.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\MainViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\MainViewModel.cs",
               "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\MainViewModel.cs",
               "RelativeToolTip": "Project\\ViewModel\\MainViewModel.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-06T00:52:00.857Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeocodeService.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
+              "RelativeDocumentMoniker": "TourPlanner.BusinessLayer\\Services\\GeocodeService.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\Services\\GeocodeService.cs*",
+              "RelativeToolTip": "TourPlanner.BusinessLayer\\Services\\GeocodeService.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:10:11.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Project\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T07:35:35.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "AddTourViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\AddTourViewModel.cs",
+              "RelativeDocumentMoniker": "Project\\ViewModel\\AddTourViewModel.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\AddTourViewModel.cs",
+              "RelativeToolTip": "Project\\ViewModel\\AddTourViewModel.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwFsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T00:03:48.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GeocodeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\GeocodeResponse.cs",
+              "RelativeDocumentMoniker": "Tourplanner.Models\\GeocodeResponse.cs",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\GeocodeResponse.cs",
+              "RelativeToolTip": "Tourplanner.Models\\GeocodeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T17:27:08.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Project.csproj",
+              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj",
+              "RelativeDocumentMoniker": "Project\\Project.csproj",
+              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj*",
+              "RelativeToolTip": "Project\\Project.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-20T20:22:02.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "RelayCommand.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\MVVM\\RelayCommand.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\MVVM\\RelayCommand.cs",
@@ -291,7 +330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "AddTourLogViewModel.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\ViewModel\\AddTourLogViewModel.cs",
               "RelativeDocumentMoniker": "Project\\ViewModel\\AddTourLogViewModel.cs",
@@ -304,7 +343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "AddLogView.xaml",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Views\\AddLogView.xaml",
               "RelativeDocumentMoniker": "Project\\Views\\AddLogView.xaml",
@@ -316,33 +355,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Tours.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\Tours.cs",
-              "RelativeDocumentMoniker": "Tourplanner.Models\\Tours.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\Tours.cs",
-              "RelativeToolTip": "Tourplanner.Models\\Tours.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAIA0wCAAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-17T15:36:33.583Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Project.csproj",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj",
-              "RelativeDocumentMoniker": "Project\\Project.csproj",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Project.csproj",
-              "RelativeToolTip": "Project\\Project.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-05-20T20:22:02.499Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "TourPlanner.BusinessLayer",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj",
               "RelativeDocumentMoniker": "TourPlanner.BusinessLayer\\TourPlanner.BusinessLayer.csproj",
@@ -355,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "AddTourView.xaml",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\Views\\AddTourView.xaml",
               "RelativeDocumentMoniker": "Project\\Views\\AddTourView.xaml",
@@ -367,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "TourPlanner.Models.csproj",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\TourPlanner.Models.csproj",
               "RelativeDocumentMoniker": "Tourplanner.Models\\TourPlanner.Models.csproj",
@@ -380,7 +393,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "TourLog.cs",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Tourplanner.Models\\TourLog.cs",
               "RelativeDocumentMoniker": "Tourplanner.Models\\TourLog.cs",
@@ -393,7 +406,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "ProjectTests",
               "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\ProjectTests\\ProjectTests.csproj",
               "RelativeDocumentMoniker": "ProjectTests\\ProjectTests.csproj",
@@ -402,19 +415,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2025-05-22T06:44:02.119Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Project\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\benja\\Desktop\\FH Technikum\\SEM4\\SWENprojekt\\Project\\MainWindow.xaml.cs",
-              "RelativeToolTip": "Project\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-05T07:35:35.583Z",
               "EditorCaption": ""
             },
             {
