@@ -6,12 +6,15 @@ using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Windows.Input;
+using Project.Loggers;
+using log4net;
 
 namespace Project.ViewModel
 {
-
     public class TourViewModel : ViewModelBase
     {
+        private static readonly ILog log = Logger.GetLogger(typeof(TourViewModel));
+
         private Tour _tour;
         public ObservableCollection<TourLog> Logs { get; set; }
 
@@ -32,17 +35,31 @@ namespace Project.ViewModel
         public ICommand DeleteLogCommand => new RelayCommand(_ => DeleteSelectedLog(), _ => SelectedLog != null);
         public ICommand AddLogCommand => new RelayCommand(_ =>
         {
-            var dialg = new AddLogView(Logs);       // dont use this, somehow with navigator
-            dialg.ShowDialog();                     // just some minus points bc mvvm rules 
+            try
+            {
+                var dialg = new AddLogView(Logs);
+                dialg.ShowDialog();
+            }
+            catch (Exception ex)
+            {
+                log.Error("Exception while opening AddLogView dialog.", ex);
+            }
         });
 
         private void DeleteSelectedLog()
         {
-            if (SelectedLog != null)
+            try
             {
-                _tour.Logs.Remove(SelectedLog);
-                Logs.Remove(SelectedLog);
-                SelectedLog = null;
+                if (SelectedLog != null)
+                {
+                    _tour.Logs.Remove(SelectedLog);
+                    Logs.Remove(SelectedLog);
+                    SelectedLog = null;
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error("Exception while deleting selected log.", ex);
             }
         }
 
@@ -63,4 +80,3 @@ namespace Project.ViewModel
         public string ImagePath { get => _tour.ImagePath; set { _tour.ImagePath = value; OnPropertyChanged(); } }
     }
 }
-

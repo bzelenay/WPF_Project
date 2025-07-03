@@ -15,6 +15,7 @@
 
   <ItemGroup>
     <None Remove="Images\doppler.png" />
+    <None Remove="log4net.config" />
   </ItemGroup>
 
 
@@ -37,8 +38,20 @@
 
 
   <ItemGroup>
+    <PackageReference Include="log4net" Version="3.1.0" />
+  </ItemGroup>
+
+
+  <ItemGroup>
     <ProjectReference Include="..\TourPlanner.BusinessLayer\TourPlanner.BusinessLayer.csproj" />
     <ProjectReference Include="..\Tourplanner.Models\TourPlanner.Models.csproj" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <Resource Include="log4net.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
   </ItemGroup>
 
 

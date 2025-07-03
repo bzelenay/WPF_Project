@@ -1,6 +1,11 @@
 ﻿using System.Configuration;
 using System.Data;
 using System.Windows;
+using log4net;
+using log4net.Config;
+using System.IO;
+using System.Reflection;
+
 
 namespace Project
 {
@@ -9,6 +14,15 @@ namespace Project
     /// </summary>
     public partial class App : Application
     {
+        protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+
+            // log4net initialisieren (liest log4net.config aus dem Ausgabeverzeichnis)
+            var logRepo = LogManager.GetRepository(Assembly.GetEntryAssembly());
+            XmlConfigurator.Configure(logRepo, new FileInfo("log4net.config"));
+        }
     }
+
 
 }

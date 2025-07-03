@@ -7,11 +7,15 @@ using Project.ViewModel.MVVM;
 using System.Windows.Input;
 using Project.Models;
 using System.Collections.ObjectModel;
+using Project.Loggers;
+using log4net;
 
 namespace Project.ViewModel
 {
     public class AddTourLogViewModel : ViewModelBase
     {
+        private static readonly ILog log = Logger.GetLogger(typeof(AddTourLogViewModel));
+
         ObservableCollection<TourLog> tour;
         private string _dateTime;
         private string _comment;
@@ -19,6 +23,7 @@ namespace Project.ViewModel
         private double _distance;
         private double _totalTime;
         private int _rating;
+
         public AddTourLogViewModel(ObservableCollection<TourLog> tour)
         {
             this.tour = tour;
@@ -32,17 +37,24 @@ namespace Project.ViewModel
         public Action? Close { get; set; }
         public ICommand AddCommand => new RelayCommand(_ =>
         {
-            tour.Add(new TourLog{
-                DateTime = this.DateTime,
-                Comment = this.Comment,
-                Difficulty = this.Difficulty,
-                TotalDistance = this.TotalDistance,
-                TotalTime = this.TotalTime,
-                Rating = this.Rating
-            });
-            Close?.Invoke();
+            try
+            {
+                tour.Add(new TourLog
+                {
+                    DateTime = this.DateTime,
+                    Comment = this.Comment,
+                    Difficulty = this.Difficulty,
+                    TotalDistance = this.TotalDistance,
+                    TotalTime = this.TotalTime,
+                    Rating = this.Rating
+                });
+                Close?.Invoke();
+            }
+            catch (Exception ex)
+            {
+                log.Error("Exception while adding a TourLog.", ex);
+            }
         }, _ => Rating != 0 && Comment != string.Empty);
-
 
         public string DateTime
         {
