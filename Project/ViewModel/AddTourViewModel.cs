@@ -5,7 +5,7 @@ using Project.Views;
 using Project.ViewModel.MVVM;
 using Project.Models;
 using Project.BusinessLayer;
-using Project.Logger;
+using Project.Loggers;
 using log4net;
 
 namespace Project.ViewModel
