@@ -35,7 +35,10 @@
             <TabControl Grid.Column="0" Grid.Row="0" Grid.RowSpan="2">
                 <TabItem Header="Tours">
                     <ListBox ItemsSource="{Binding Tours}" SelectedItem="{Binding SelectedTour}" 
-                             HorizontalContentAlignment="Stretch">
+                             HorizontalContentAlignment="Stretch" AllowDrop="True"
+                             PreviewMouseLeftButtonDown="ListBox_PreviewMouseLeftButtonDown"
+                             PreviewMouseMove="ListBox_PreviewMouseMove"
+                             Drop="ListBox_Drop">
                         <ListBox.ItemTemplate>
                             <DataTemplate>
                                 <TextBlock Text="{Binding Name}" Padding="5"/>
