@@ -6,6 +6,8 @@
         xmlns:local="clr-namespace:Project"
         xmlns:views="clr-namespace:Project.Views"
         xmlns:helpers="clr-namespace:Project.Helpers"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+
         mc:Ignorable="d"
         Title="MainWindow" Height="500" Width="900" MinHeight="450" MinWidth="800">
     <Window.Resources>
@@ -96,7 +98,8 @@
                 </TabItem>
                 <TabItem Header="Route" Name="RouteTab">
                     <Grid>
-                        <WebBrowser helpers:WebBrowserHelper.BindableSource="{Binding MapUri}" />
+                        <wv2:WebView2 Source="{Binding MapUri}" />
+
                     </Grid>
                 </TabItem>
             </TabControl>

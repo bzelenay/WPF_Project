@@ -1,8 +1,11 @@
-﻿namespace Project.Models.Directions
+﻿using System.Collections.Generic;
+
+namespace Project.Models.Directions
 {
     public class DirectionsResponse
     {
-        public List<Feature> Features { get; set; }
+        public List<double> bbox { get; set; } 
+        public List<Feature> features { get; set; }
     }
 
     public class Feature

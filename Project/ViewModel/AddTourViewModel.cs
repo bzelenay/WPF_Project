@@ -85,7 +85,17 @@ namespace Project.ViewModel
         }
 
         public Action? Close { get; set; }
-
+        public List<string> TransportTypes { get; } = new()
+        {
+            "driving-car",
+            "driving-hgv",
+            "cycling-regular",
+            "cycling-mountain",
+            "cycling-road",
+            "foot-walking",
+            "foot-hiking",
+            "wheelchair"
+        };
         public ICommand AddCommand => new RelayCommand(async _ =>
         {
             try
@@ -108,7 +118,7 @@ namespace Project.ViewModel
 
                 DirectionsResponse? directions = await _directionsService.GetDirectionsAsync(this.Transport, fromCoords, toCoords);
 
-                if (directions == null || directions.Features == null || directions.Features.Count == 0)
+                if (directions == null || directions.features == null || directions.features.Count == 0)
                 {
                     log.Error($"Could not retrieve directions for this route. Transport: {this.Transport}, FromCoords: [{string.Join(",", fromCoords)}], ToCoords: [{string.Join(",", toCoords)}]");
                     return;
@@ -117,7 +127,7 @@ namespace Project.ViewModel
                 // ⬇️ Export directions to JS file for Leaflet map
                 try
                 {
-                    string outputPath = "directions.js";
+                    string outputPath = Path.Combine("MapAssets", "directions.js");
                     Project.Helpers.MapExporter.ExportDirectionsToJs(directions, outputPath);
                 }
                 catch (Exception ex)
@@ -125,7 +135,7 @@ namespace Project.ViewModel
                     log.Error("Failed to export directions to JS file.", ex);
                 }
 
-                var summary = directions.Features[0].Properties.Summary;
+                var summary = directions.features[0].Properties.Summary;
                 var distance = summary.Distance;
                 var duration = summary.Duration;
 

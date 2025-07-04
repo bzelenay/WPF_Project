@@ -10,9 +10,13 @@
 
   <ItemGroup>
     <Compile Remove="NewFolder1\**" />
+    <Compile Remove="NewFolder\**" />
     <EmbeddedResource Remove="NewFolder1\**" />
+    <EmbeddedResource Remove="NewFolder\**" />
     <None Remove="NewFolder1\**" />
+    <None Remove="NewFolder\**" />
     <Page Remove="NewFolder1\**" />
+    <Page Remove="NewFolder\**" />
   </ItemGroup>
 
   <ItemGroup>
@@ -22,7 +26,10 @@
 
   <ItemGroup>
     <None Remove="Images\doppler.png" />
+    <None Remove="leaflet.html" />
     <None Remove="log4net.config" />
+    <None Remove="MapAssets\leaflet.js" />
+ 
   </ItemGroup>
 
 
@@ -43,7 +50,9 @@
 
 
   <ItemGroup>
+    <PackageReference Include="EmbedIO" Version="3.4.0" />
     <PackageReference Include="log4net" Version="3.1.0" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3351.48" />
   </ItemGroup>
 
 
@@ -55,6 +64,12 @@
 
   <ItemGroup>
     <Content Include="log4net.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="MapAssets\leaflet.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="MapAssets\leaflet.js">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>

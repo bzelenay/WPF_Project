@@ -75,29 +75,22 @@ namespace Project.ViewModel
         {
             try
             {
-                string path = Path.GetFullPath("leaflet.html");
-                if (File.Exists(path))
-                {
-                    MapUri = new Uri(path);
-                }
-                else
-                {
-                    log.Warn("leaflet.html not found.");
-                    MapUri = null;
-                }
+                // Use localhost to avoid WebBrowser security warnings
+                MapUri = new Uri("http://localhost:9696/leaflet.html");
+
+                log.Debug("Map loaded from http://localhost:9696/leaflet.html");
             }
             catch (Exception ex)
             {
-                log.Error("Could not load map URI.", ex);
+                log.Error("Could not set map URI.", ex);
                 MapUri = null;
             }
         }
 
+
         public MainViewModel(ILog logger)
         {
-
             log = logger;
-            log.Warn("This is a test warning from startup.");
             Tours = ToursOC.AllTours;
             SelectedTour = Tours.FirstOrDefault();
             LoadMapForSelectedTour();
