@@ -17,11 +17,10 @@ namespace Project
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
-
-            // log4net initialisieren (liest log4net.config aus dem Ausgabeverzeichnis)
             var logRepo = LogManager.GetRepository(Assembly.GetEntryAssembly());
             XmlConfigurator.Configure(logRepo, new FileInfo("log4net.config"));
         }
+
     }
 
 

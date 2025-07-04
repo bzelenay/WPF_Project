@@ -10,6 +10,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using Project.Loggers;
+using log4net;
 
 namespace Project
 {
@@ -21,14 +23,16 @@ namespace Project
         public MainWindow()
         {
             InitializeComponent();
-            MainViewModel vm = new MainViewModel();
-            DataContext = vm;
+            var logger = Logger.GetLogger(typeof(MainViewModel));
+            DataContext = new MainViewModel(logger);
+            
         }
 
         private void TabControl_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
 
         }
-       // public event PropertyChangedEventHandler? PropertyChanged;
+        // public event PropertyChangedEventHandler? PropertyChanged;
     }
+
 }

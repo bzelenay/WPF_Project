@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leaflet Map with Directions</title>
+
+    <!-- Leaflet CSS + JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+    <!-- The directions data (created at runtime) -->
+    <script src="./directions.js"></script>
+</head>
+<body style="margin: 0; padding: 0;">
+    <div id="map" style="height: 100vh;"></div>
+    <script>
+        var map = L.map('map');
+
+        // Fit bounds to route bbox
+        var bbox = directions.bbox;
+        map.fitBounds([[bbox[1], bbox[0]], [bbox[3], bbox[2]]]);
+
+        // Tile layer (OpenStreetMap)
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Add route from GeoJSON
+        L.geoJSON(directions).addTo(map);
+    </script>
+</body>
+</html>

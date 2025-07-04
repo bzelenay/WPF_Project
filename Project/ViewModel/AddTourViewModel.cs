@@ -1,24 +1,30 @@
 ﻿using System;
+using System.IO;
 using System.Linq;
 using System.Windows.Input;
+using Project.Models;
+using Project.Models.Directions;
+using Project.Models.Geocoding;
+
 using Project.Views;
 using Project.ViewModel.MVVM;
-using Project.Models;
 using Project.BusinessLayer;
-using Project.Loggers;
+using Project.Loggers; 
 using log4net;
 
 namespace Project.ViewModel
 {
     public class AddTourViewModel : ViewModelBase
     {
-        private static readonly ILog log = Logger.GetLogger(typeof(AddTourViewModel));
+        private readonly ILog log;
 
         private readonly GeocodeService _geocodeService;
         private readonly DirectionsService _directionsService;
 
         public AddTourViewModel()
         {
+            log = Logger.GetLogger(typeof(AddTourViewModel)); // ✅ instance logger
+
             _name = string.Empty;
             _description = string.Empty;
             _from = string.Empty;
@@ -27,8 +33,11 @@ namespace Project.ViewModel
             _distance = 0;
             _time = 0;
 
-            _geocodeService = new GeocodeService();
-            _directionsService = new DirectionsService();
+            var geoLogger = Logger.GetLogger(typeof(GeocodeService));
+            var dirLogger = Logger.GetLogger(typeof(DirectionsService));
+
+            _geocodeService = new GeocodeService(geoLogger);
+            _directionsService = new DirectionsService(dirLogger);
         }
 
         private string _name;
@@ -86,6 +95,10 @@ namespace Project.ViewModel
 
                 var fromCoords = fromResult?.Features?.FirstOrDefault()?.Geometry?.Coordinates?.ToArray();
                 var toCoords = toResult?.Features?.FirstOrDefault()?.Geometry?.Coordinates?.ToArray();
+               
+                log.Debug($"From coords: {fromCoords[0]}, {fromCoords[1]}");
+                log.Debug($"To coords:   {toCoords[0]}, {toCoords[1]}");
+
 
                 if (fromCoords == null || toCoords == null)
                 {
@@ -95,15 +108,26 @@ namespace Project.ViewModel
 
                 DirectionsResponse? directions = await _directionsService.GetDirectionsAsync(this.Transport, fromCoords, toCoords);
 
-                if (directions == null || directions.Routes == null || directions.Routes.Count == 0)
+                if (directions == null || directions.Features == null || directions.Features.Count == 0)
                 {
                     log.Error($"Could not retrieve directions for this route. Transport: {this.Transport}, FromCoords: [{string.Join(",", fromCoords)}], ToCoords: [{string.Join(",", toCoords)}]");
                     return;
                 }
 
-                var summary = directions.Routes[0].Summary;
-                var distance = summary.Distance;   // meters
-                var duration = summary.Duration;   // seconds
+                // ⬇️ Export directions to JS file for Leaflet map
+                try
+                {
+                    string outputPath = "directions.js";
+                    Project.Helpers.MapExporter.ExportDirectionsToJs(directions, outputPath);
+                }
+                catch (Exception ex)
+                {
+                    log.Error("Failed to export directions to JS file.", ex);
+                }
+
+                var summary = directions.Features[0].Properties.Summary;
+                var distance = summary.Distance;
+                var duration = summary.Duration;
 
                 ToursOC.AllTours.Add(new TourViewModel(new Tour
                 {
@@ -112,16 +136,20 @@ namespace Project.ViewModel
                     From = this.From,
                     To = this.To,
                     TransportType = this.Transport,
-                    Distance = distance / 1000.0,
-                    EstimatedTime = duration / 60.0,
+                    Distance = distance / 1000,
+                    EstimatedTime = duration / 60,
                     ImagePath = ""
                 }));
+
                 Close?.Invoke();
             }
             catch (Exception ex)
             {
                 log.Error("Exception while adding a new tour.", ex);
             }
-        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description));
+        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description))
+        {
+
+        };
     }
 }

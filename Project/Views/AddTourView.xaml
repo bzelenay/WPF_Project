@@ -61,6 +61,8 @@
             <Label Grid.Column="0" Content="Transport Type" HorizontalAlignment="Left"/>
             <TextBox Grid.Column="1" Text="{Binding Transport, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
         </Grid>
+        
+        <!--
         <Grid Grid.Row="5" Grid.Column="0" MaxHeight="30">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="1*"/>
@@ -76,7 +78,9 @@
             </Grid.ColumnDefinitions>
             <Label Grid.Column="0" Content="Estimated Time" HorizontalAlignment="Left"/>
             <TextBox Grid.Column="1" Text="{Binding Time, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
-        </Grid>
+        </Grid> 
+        -->
+        
         <Grid Grid.Row="7" Grid.Column="0" MaxHeight="30">
             <Button Command="{Binding AddCommand}" Width="50" Height="20" 
             HorizontalAlignment="Left" Grid.Column="0">Add</Button>

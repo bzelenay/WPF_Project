@@ -4,7 +4,8 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Project"
-        xmlns:views="clr-namespace:Project.Views" 
+        xmlns:views="clr-namespace:Project.Views"
+        xmlns:helpers="clr-namespace:Project.Helpers"
         mc:Ignorable="d"
         Title="MainWindow" Height="500" Width="900" MinHeight="450" MinWidth="800">
     <Window.Resources>
@@ -93,10 +94,11 @@
                     </StackPanel>
 
                 </TabItem>
-                <TabItem Header="Route">
-                    <Image Source="{Binding SelectedTour.ImagePath, Converter={StaticResource StringToImageSourceConverter}}"  Stretch="Fill"/>
+                <TabItem Header="Route" Name="RouteTab">
+                    <Grid>
+                        <WebBrowser helpers:WebBrowserHelper.BindableSource="{Binding MapUri}" />
+                    </Grid>
                 </TabItem>
-
             </TabControl>
 
             <!-- Logs Section -->
