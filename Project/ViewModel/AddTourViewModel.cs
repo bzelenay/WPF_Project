@@ -139,18 +139,19 @@ namespace Project.ViewModel
                 var distance = summary.Distance;
                 var duration = summary.Duration;
 
-                ToursOC.AllTours.Add(new TourViewModel(new Tour
+                Tour newtour = new Tour
                 {
                     Name = this.Name,
                     Description = this.Description,
                     From = this.From,
                     To = this.To,
                     TransportType = this.Transport,
-                    Distance = distance / 1000,
-                    EstimatedTime = duration / 60,
+                    Distance = distance / 1000.0,  // → km
+                    EstimatedTime = duration / 60.0,    // → minutes
                     ImagePath = ""
-                }));
-
+                };
+                ToursOC.AllTours.Add(new TourViewModel(newtour));
+                App.repo.AddTour(newtour);
                 Close?.Invoke();
             }
             catch (Exception ex)

@@ -23,8 +23,9 @@ namespace Project.ViewModel
         private double _distance;
         private double _totalTime;
         private int _rating;
+        private int id;
 
-        public AddTourLogViewModel(ObservableCollection<TourLog> tour)
+        public AddTourLogViewModel(ObservableCollection<TourLog> tour, int Id)
         {
             this.tour = tour;
             _dateTime = string.Empty;
@@ -33,13 +34,14 @@ namespace Project.ViewModel
             _distance = 0;
             _totalTime = 0;
             _rating = 0;
+            id = Id;
         }
         public Action? Close { get; set; }
         public ICommand AddCommand => new RelayCommand(_ =>
         {
             try
             {
-                tour.Add(new TourLog
+                TourLog log = new TourLog
                 {
                     DateTime = this.DateTime,
                     Comment = this.Comment,
@@ -47,7 +49,9 @@ namespace Project.ViewModel
                     TotalDistance = this.TotalDistance,
                     TotalTime = this.TotalTime,
                     Rating = this.Rating
-                });
+                };
+                tour.Add(log);
+                App.repo.AddTourLog(log, id);
                 Close?.Invoke();
             }
             catch (Exception ex)

@@ -9,14 +9,14 @@ using Project.Models;
 
 namespace TourPlanner.Db
 {
-    class FactDbContext : DbContext
+    class TourDbContext : DbContext
     {
         private readonly string _connectionString;
 
         public DbSet<Tour> Tours { get; set; }
         public DbSet<TourLog> Tourlogs { get; set; }
 
-        public FactDbContext(Config configuration)
+        public TourDbContext(Config configuration)
         {
             var builder = new NpgsqlConnectionStringBuilder(configuration.BaseConnectionString)
             {
@@ -34,6 +34,7 @@ namespace TourPlanner.Db
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<Tour>().HasKey(f => f.Id);
+            modelBuilder.Entity<TourLog>().HasKey(f => f.Id);
         }
     }
 }

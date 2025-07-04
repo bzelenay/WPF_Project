@@ -5,6 +5,7 @@ using log4net;
 using log4net.Config;
 using System.IO;
 using System.Reflection;
+using TourPlanner.Db;
 
 
 namespace Project
@@ -14,6 +15,8 @@ namespace Project
     /// </summary>
     public partial class App : Application
     {
+        public static Config configuration = new Config();
+        public static Repository repo = new Repository(configuration);
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);

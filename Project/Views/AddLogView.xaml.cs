@@ -22,10 +22,10 @@ namespace Project.Views
     /// </summary>
     public partial class AddLogView : Window
     {
-        public AddLogView(ObservableCollection<TourLog> tour)
+        public AddLogView(ObservableCollection<TourLog> tour, int id)
         {
             InitializeComponent();
-            AddTourLogViewModel vm = new AddTourLogViewModel(tour);
+            AddTourLogViewModel vm = new AddTourLogViewModel(tour, id);
             DataContext = vm;
             vm.Close += () => Close();
         }

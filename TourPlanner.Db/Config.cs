@@ -8,7 +8,7 @@ namespace TourPlanner.Db
 {
     public class Config
     {
-        public string BaseConnectionString = "\"Host=localhost;Username=theowendel;Password=swen1;Database=notknowyet\"";
+        public string BaseConnectionString = "Host=localhost;Username=theowendel;Password=swen1;Database=projectToursDB;";
         public string Username = "theowendel";
         public string Password = "swen1";
     }

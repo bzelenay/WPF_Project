@@ -92,12 +92,14 @@ namespace Project.ViewModel
         {
             log = logger;
             Tours = ToursOC.AllTours;
+            ToursOC.AddToursToObservable();
             SelectedTour = Tours.FirstOrDefault();
             LoadMapForSelectedTour();
         }
         public MainViewModel()
         {
             Tours = ToursOC.AllTours;
+            ToursOC.AddToursToObservable();
             SelectedTour = Tours.FirstOrDefault();
             LoadMapForSelectedTour();
         }
@@ -108,6 +110,8 @@ namespace Project.ViewModel
             {
                 if (SelectedTour != null)
                 {
+                    App.repo.RemoveAllTourLogs(SelectedTour._tour);
+                    App.repo.RemoveTour(SelectedTour._tour);
                     Tours.Remove(SelectedTour);
                 }
             }

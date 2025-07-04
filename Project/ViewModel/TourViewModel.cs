@@ -15,7 +15,7 @@ namespace Project.ViewModel
     {
         private static readonly ILog log = Logger.GetLogger(typeof(TourViewModel));
 
-        private Tour _tour;
+        public Tour _tour;
         public ObservableCollection<TourLog> Logs { get; set; }
 
         private TourLog selectedLog;
@@ -37,7 +37,7 @@ namespace Project.ViewModel
         {
             try
             {
-                var dialg = new AddLogView(Logs);
+                var dialg = new AddLogView(Logs, _tour.Id);
                 dialg.ShowDialog();
             }
             catch (Exception ex)
@@ -52,6 +52,7 @@ namespace Project.ViewModel
             {
                 if (SelectedLog != null)
                 {
+                    App.repo.RemoveTourLog(SelectedLog);
                     _tour.Logs.Remove(SelectedLog);
                     Logs.Remove(SelectedLog);
                     SelectedLog = null;
