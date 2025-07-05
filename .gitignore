@@ -44,7 +44,6 @@ project.assets.json
 
 # Others (optional, generated files)
 *.cache
-*.db
 *.db-shm
 *.db-wal
 *.dtbcache.v2
