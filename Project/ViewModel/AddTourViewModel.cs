@@ -11,6 +11,7 @@ using Project.ViewModel.MVVM;
 using Project.BusinessLayer;
 using Project.Loggers; 
 using log4net;
+using System.Text.Json;
 
 namespace Project.ViewModel
 {
@@ -115,27 +116,20 @@ namespace Project.ViewModel
                     log.Error($"Could not geocode one or both addresses. From: {this.From}, To: {this.To}");
                     return;
                 }
+                log.Debug($"From coords: {fromCoords[0]}, {fromCoords[1]}");
+                log.Debug($"To coords:   {toCoords[0]}, {toCoords[1]}");
 
                 DirectionsResponse? directions = await _directionsService.GetDirectionsAsync(this.Transport, fromCoords, toCoords);
 
-                if (directions == null || directions.features == null || directions.features.Count == 0)
+                if (directions == null || directions.Features == null || directions.Features.Count == 0)
                 {
                     log.Error($"Could not retrieve directions for this route. Transport: {this.Transport}, FromCoords: [{string.Join(",", fromCoords)}], ToCoords: [{string.Join(",", toCoords)}]");
                     return;
                 }
 
-                // ⬇️ Export directions to JS file for Leaflet map
-                try
-                {
-                    string outputPath = Path.Combine("MapAssets", "directions.js");
-                    Project.Helpers.MapExporter.ExportDirectionsToJs(directions, outputPath);
-                }
-                catch (Exception ex)
-                {
-                    log.Error("Failed to export directions to JS file.", ex);
-                }
+               
 
-                var summary = directions.features[0].Properties.Summary;
+                var summary = directions.Features[0].Properties.Summary;
                 var distance = summary.Distance;
                 var duration = summary.Duration;
 
@@ -146,9 +140,10 @@ namespace Project.ViewModel
                     From = this.From,
                     To = this.To,
                     TransportType = this.Transport,
-                    Distance = distance / 1000.0,  // → km
-                    EstimatedTime = duration / 60.0,    // → minutes
-                    ImagePath = ""
+                    Distance = distance / 1000.0,  //  km
+                    EstimatedTime = duration / 60.0,    //  minutes
+                    DirectionsJson = JsonSerializer.Serialize(directions)
+
                 };
                 ToursOC.AllTours.Add(new TourViewModel(newtour));
                 App.repo.AddTour(newtour);

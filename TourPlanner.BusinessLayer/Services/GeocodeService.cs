@@ -23,7 +23,14 @@ namespace Project.BusinessLayer
 
         public async Task<GeocodeResponse?> GeocodeAddressAsync(string address)
         {
-            var url = $"{BaseUrl}?api_key={ApiKey}&text={Uri.EscapeDataString(address)}&boundary.country=AT";
+            string viennaLat = "48.2081743";
+            string viennaLon = "16.3738189";
+            string url = $"{BaseUrl}"
+                       + $"?api_key={ApiKey}"
+                       + $"&text={Uri.EscapeDataString(address)}"
+                       + $"&boundary.country=AT"
+                       + $"&focus.point.lat={viennaLat}"
+                       + $"&focus.point.lon={viennaLon}";
 
             try
             {

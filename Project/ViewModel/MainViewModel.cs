@@ -55,11 +55,19 @@ namespace Project.ViewModel
                 {
                     selectedTour = value;
                     OnPropertyChanged();
+                    WriteDirectionsJsFromTour(selectedTour);
                     LoadMapForSelectedTour();
                 }
             }
         }
-
+        private void WriteDirectionsJsFromTour(TourViewModel tourVm)
+        {
+            if (tourVm?.DirectionsJson != null)
+            {
+                string outputPath = Path.Combine("MapAssets", "directions.js");
+                File.WriteAllText(outputPath, $"var directions = {tourVm.DirectionsJson};");
+            }
+        }
         private Uri _mapUri;
         public Uri MapUri
         {
@@ -75,10 +83,14 @@ namespace Project.ViewModel
         {
             try
             {
-                // Use localhost to avoid WebBrowser security warnings
-                MapUri = new Uri("http://localhost:9696/leaflet.html");
+                string appDir = AppDomain.CurrentDomain.BaseDirectory;
+                string filePath = Path.Combine(appDir, "MapAssets", "leaflet.html");
 
-                log.Debug("Map loaded from http://localhost:9696/leaflet.html");
+                MapUri = null;
+                string fileUrl = "file:///" + filePath.Replace("\\", "/") + "?" + DateTime.Now.Ticks;
+                MapUri = new Uri(fileUrl);
+
+                log.Debug($"Map loaded from {filePath}");
             }
             catch (Exception ex)
             {

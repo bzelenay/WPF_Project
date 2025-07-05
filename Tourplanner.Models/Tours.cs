@@ -21,7 +21,7 @@ namespace Project.Models
         public double? Popularity { get; set; }
         public double? ChildFriendliness { get; set; }
 
-
+        public string DirectionsJson { get; set; }
 
         public List<TourLog> Logs { get; set; } = new List<TourLog>();
     }

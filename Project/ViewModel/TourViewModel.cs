@@ -70,7 +70,7 @@ namespace Project.ViewModel
             Logs = new ObservableCollection<TourLog>(_tour.Logs);
             SelectedLog = Logs.FirstOrDefault();
         }
-
+        
         public string Name { get => _tour.Name; set { _tour.Name = value; OnPropertyChanged(); } }
         public string TourDescription { get => _tour.Description; set { _tour.Description = value; OnPropertyChanged(); } }
         public string From { get => _tour.From; set { _tour.From = value; OnPropertyChanged(); } }
@@ -78,6 +78,6 @@ namespace Project.ViewModel
         public string TransportType { get => _tour.TransportType; set { _tour.TransportType = value; OnPropertyChanged(); } }
         public double TourDistance { get => _tour.Distance; set { _tour.Distance = value; OnPropertyChanged(); } }
         public double EstimatedTime { get => _tour.EstimatedTime; set { _tour.EstimatedTime = value; OnPropertyChanged(); } }
-        public string ImagePath { get => _tour.ImagePath; set { _tour.ImagePath = value; OnPropertyChanged(); } }
+        public string DirectionsJson { get => _tour.DirectionsJson; set { _tour.DirectionsJson = value; OnPropertyChanged(); } }
     }
 }

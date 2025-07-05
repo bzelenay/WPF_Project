@@ -96,6 +96,7 @@ namespace TourPlanner.Db
             f.TransportType = tour.TransportType;
             f.Distance = tour.Distance;
             f.EstimatedTime = tour.EstimatedTime;
+            f.DirectionsJson = tour.DirectionsJson;
             context.SaveChanges();
         }
 

@@ -49,7 +49,7 @@ namespace Project.BusinessLayer
                 var directions = JsonSerializer.Deserialize<DirectionsResponse>(content, options);
                 if (directions == null)          
                     _log.Warn("Deserialized DirectionsResponse is null.");
-                if (directions.bbox == null)
+                if (directions.BBox == null)
                     _log.Warn("DirectionsResponse.Bbox is null!");
 
 
