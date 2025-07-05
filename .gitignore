@@ -27,3 +27,58 @@ TourPlanner.Db/bin/
 TourPlanner.Db/obj/
 Tourplanner.Models/bin/
 Tourplanner.Models/obj/
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+*.dgspec.json
+*.g.props
+*.g.targets
+
+# MSBuild binary log
+*.binlog
+
+# Others (optional, generated files)
+*.cache
+*.db
+*.db-shm
+*.db-wal
+*.dtbcache.v2
+*.futdcache.v2
+*.DocumentLayout.json
+*.DocumentLayout.backup.json
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Backup & VS specific
+*.bak
+*.Backup
+*.orig
+*.tmp
+*.svclog
+
+# DotCover
+.idea/.idea.DotSettings
+.idea/.idea.DotSettings.user
+
+
