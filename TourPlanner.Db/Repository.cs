@@ -42,6 +42,11 @@ namespace TourPlanner.Db
                 context.Add(tour);
                 context.SaveChanges();
             }
+            if(tour.Logs.Count == 0)
+            {
+                context.Add(tour);
+                context.SaveChanges();
+            }
         }
         public void AddTourLog(TourLog tourlog, int id)
         {
