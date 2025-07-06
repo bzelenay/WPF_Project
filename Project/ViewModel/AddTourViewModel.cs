@@ -153,7 +153,7 @@ namespace Project.ViewModel
             {
                 log.Error("Exception while adding a new tour.", ex);
             }
-        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description))
+        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description) && !string.IsNullOrWhiteSpace(From) && !string.IsNullOrWhiteSpace(To) && !string.IsNullOrWhiteSpace(Transport))
         {
 
         };

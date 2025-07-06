@@ -54,6 +54,8 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
                 <Button Command="{Binding AddTourCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="1">+</Button>
@@ -61,6 +63,10 @@
                         VerticalAlignment="Top" Grid.Column="2">-</Button>
                 <Button Command="{Binding ModifyTourCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="3">...</Button>
+                <Button Command="{Binding ReportAllTourCommand}" Width="25" Height="20" 
+                    VerticalAlignment="Top" Grid.Column="4">R</Button>
+                <Button Command="{Binding GenerateReportOneTourCommand}" Width="25" Height="20" 
+                    VerticalAlignment="Top" Grid.Column="5">r</Button>
             </Grid>
 
             <!-- Right: Details Panel -->

@@ -58,7 +58,7 @@ namespace Project.ViewModel
             {
                 log.Error("Exception while adding a TourLog.", ex);
             }
-        }, _ => Rating != 0 && Comment != string.Empty);
+        }, _ => Comment != string.Empty && DateTime != string.Empty && TotalTime != 0);
 
         public string DateTime
         {

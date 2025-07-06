@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Net;
 using System.Text;
@@ -7,6 +8,7 @@ using System.Threading.Tasks;
 
 namespace Project.Models
 {
+    [Table("Tours")]
     public class Tour
     {
         public int Id { get; set; } = 0;
@@ -21,7 +23,7 @@ namespace Project.Models
         public double? Popularity { get; set; }
         public double? ChildFriendliness { get; set; }
 
-        public string DirectionsJson { get; set; }
+        public string? DirectionsJson { get; set; }
 
         public List<TourLog> Logs { get; set; } = new List<TourLog>();
     }

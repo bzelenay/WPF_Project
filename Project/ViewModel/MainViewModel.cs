@@ -8,6 +8,7 @@ using System.Windows.Input;
 using Project.Loggers; 
 using log4net;
 using System.IO;
+using TourPlanner.BusinessLayer;
 
 namespace Project.ViewModel
 {
@@ -18,6 +19,18 @@ namespace Project.ViewModel
         public ObservableCollection<TourViewModel> Tours { get; set; }
 
         public ICommand DeleteTourCommand => new RelayCommand(_ => DeleteSelectedTour(), _ => SelectedTour != null);
+        public ICommand ReportAllTourCommand => new RelayCommand(_ => {
+            List<Tour> AllTours = new List<Tour>();
+            foreach (TourViewModel t in Tours)
+            {
+                AllTours.Add(t._tour);
+            }
+            ReportGenerating.GenerateReportAll(AllTours);
+        });
+
+        public ICommand GenerateReportOneTourCommand => new RelayCommand(_ => {
+            ReportGenerating.GenerateReportOne(SelectedTour._tour, SelectedTour._tour.Logs);
+        }, _ => SelectedTour != null);
 
         public ICommand AddTourCommand => new RelayCommand(_ =>
         {
