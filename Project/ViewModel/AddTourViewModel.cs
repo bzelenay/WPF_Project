@@ -19,8 +19,8 @@ namespace Project.ViewModel
     {
         private readonly ILog log;
 
-        private readonly GeocodeService _geocodeService;
-        private readonly DirectionsService _directionsService;
+        private readonly IGeocodeService _geocodeService;
+        private readonly IDirectionsService _directionsService;
 
         public AddTourViewModel()
         {

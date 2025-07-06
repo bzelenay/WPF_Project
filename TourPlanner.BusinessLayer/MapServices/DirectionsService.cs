@@ -8,7 +8,7 @@ using System;
 
 namespace Project.BusinessLayer
 {
-    public class DirectionsService
+    public class DirectionsService : IDirectionsService
     {
         private readonly ILog _log;
         private readonly HttpClient _httpClient;

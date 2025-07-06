@@ -7,7 +7,7 @@ using log4net;
 
 namespace Project.BusinessLayer
 {
-    public class GeocodeService
+    public class GeocodeService : IGeocodeService
     {
         private readonly HttpClient _httpClient;
         private readonly ILog _log;
