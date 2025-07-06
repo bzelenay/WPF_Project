@@ -80,7 +80,7 @@ namespace ProjectTests
             mainViewModel.Description = "a description";
             mainViewModel.From = "Vienna";
             mainViewModel.To = "Tulln";
-            mainViewModel.Transport = "Driving Car";
+            mainViewModel.Transport = "driving-car";
 
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
@@ -95,7 +95,7 @@ namespace ProjectTests
             mainViewModel.Description = string.Empty;
             mainViewModel.From = "Vienna";
             mainViewModel.To = "Tulln";
-            mainViewModel.Transport = "Driving Car";
+            mainViewModel.Transport = "driving-car";
 
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
@@ -110,7 +110,7 @@ namespace ProjectTests
             mainViewModel.Description = "something";
             mainViewModel.From = string.Empty;
             mainViewModel.To = "Tulln";
-            mainViewModel.Transport = "Driving Car";
+            mainViewModel.Transport = "driving-car";
 
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
@@ -125,7 +125,7 @@ namespace ProjectTests
             mainViewModel.Description = "something";
             mainViewModel.From = "Vienna";
             mainViewModel.To = string.Empty;
-            mainViewModel.Transport = "Driving Car";
+            mainViewModel.Transport = "driving-car";
 
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
@@ -155,7 +155,7 @@ namespace ProjectTests
             mainViewModel.Description = "something";
             mainViewModel.From = "Vienna";
             mainViewModel.To = "Tulln";
-            mainViewModel.Transport = "Driving Car";
+            mainViewModel.Transport = "driving-car";
 
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
