@@ -67,20 +67,31 @@ namespace Project.ViewModel
                 if (selectedTour != value)
                 {
                     selectedTour = value;
+                    log.Debug($"SelectedTour changed to {selectedTour?.Name}");
                     OnPropertyChanged();
                     WriteDirectionsJsFromTour(selectedTour);
                     LoadMapForSelectedTour();
                 }
+                else
+                {
+                    log.Debug("SelectedTour set to same value, no action taken.");
+                }
             }
+
+
         }
+
         private void WriteDirectionsJsFromTour(TourViewModel tourVm)
         {
             if (tourVm?.DirectionsJson != null)
             {
+                log.Debug($"Writing directions.js for tour {tourVm.Name}");
                 string outputPath = Path.Combine("MapAssets", "directions.js");
                 File.WriteAllText(outputPath, $"var directions = {tourVm.DirectionsJson};");
             }
         }
+
+
         private Uri _mapUri;
         public Uri MapUri
         {
@@ -99,7 +110,6 @@ namespace Project.ViewModel
                 string appDir = AppDomain.CurrentDomain.BaseDirectory;
                 string filePath = Path.Combine(appDir, "MapAssets", "leaflet.html");
 
-                MapUri = null;
                 string fileUrl = "file:///" + filePath.Replace("\\", "/") + "?" + DateTime.Now.Ticks;
                 MapUri = new Uri(fileUrl);
 
@@ -108,7 +118,7 @@ namespace Project.ViewModel
             catch (Exception ex)
             {
                 log.Error("Could not set map URI.", ex);
-                MapUri = null;
+                
             }
         }
 
