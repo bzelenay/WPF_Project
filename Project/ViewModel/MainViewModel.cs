@@ -121,13 +121,7 @@ namespace Project.ViewModel
             SelectedTour = Tours.FirstOrDefault();
             LoadMapForSelectedTour();
         }
-        public MainViewModel()
-        {
-            Tours = ToursOC.AllTours;
-            ToursOC.AddToursToObservable();
-            SelectedTour = Tours.FirstOrDefault();
-            LoadMapForSelectedTour();
-        }
+        
 
         private void DeleteSelectedTour()
         {

@@ -140,8 +140,8 @@ namespace Project.ViewModel
                     From = this.From,
                     To = this.To,
                     TransportType = this.Transport,
-                    Distance = distance / 1000.0,  //  km
-                    EstimatedTime = duration / 60.0,    //  minutes
+                    Distance = Math.Round(distance / 1000, 3),        // km
+                    EstimatedTime = Math.Round(duration / 60, 2),     //  minutes
                     DirectionsJson = JsonSerializer.Serialize(directions)
 
                 };
