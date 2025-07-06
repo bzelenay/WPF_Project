@@ -11,7 +11,7 @@ using Project.Models;
 
 namespace TourPlanner.Db
 {
-    public class Repository
+    public class Repository : IRepository
     {
         private readonly Config _configuration;
         private TourDbContext context;
@@ -21,7 +21,7 @@ namespace TourPlanner.Db
             context = new TourDbContext(_configuration);
 
             try
-            {           
+            {
                 context.Database.EnsureCreated();
             }
             catch (NpgsqlException e)
@@ -42,7 +42,7 @@ namespace TourPlanner.Db
                 context.Add(tour);
                 context.SaveChanges();
             }
-            if(tour.Logs.Count == 0)
+            if (tour.Logs.Count == 0)
             {
                 context.Add(tour);
                 context.SaveChanges();
@@ -77,11 +77,11 @@ namespace TourPlanner.Db
             var f = GetAllTourLogs(tour.Id);
             if (f != null)
             {
-                foreach(TourLog log in f)
+                foreach (TourLog log in f)
                 {
                     context.Tourlogs.Remove(log);
                 }
-                
+
                 context.SaveChanges();
             }
         }
@@ -108,6 +108,13 @@ namespace TourPlanner.Db
                 context.Tourlogs.Remove(f);
                 context.SaveChanges();
             }
+        }
+
+        public Tour GetTourById(int id)
+        {
+            return context.Tours
+                .Include(t => t.Logs)
+                .FirstOrDefault(t => t.Id == id);
         }
     }
 }

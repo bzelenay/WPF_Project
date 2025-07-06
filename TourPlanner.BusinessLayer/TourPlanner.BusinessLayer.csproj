@@ -15,6 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\TourPlanner.Db\TourPlanner.Db.csproj" />
     <ProjectReference Include="..\Tourplanner.Models\TourPlanner.Models.csproj" />
   </ItemGroup>
 

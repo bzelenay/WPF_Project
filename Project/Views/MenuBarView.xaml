@@ -15,9 +15,10 @@
 
         <!-- Menu Bar -->
         <Menu DockPanel.Dock="Top">
-            <MenuItem Header="File">
-                <MenuItem Header="test1" />
-                <MenuItem Header="test2" />
+            <MenuItem Header="Export">
+                <Button Content="Export currently selected tour"
+        Command="{Binding ExportTourCommand}"
+        Margin="10"/>
             </MenuItem>
             <Separator />
             <MenuItem Header="Edit">
