@@ -1,11 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Project.ViewModel.MVVM;
 using System.Windows.Input;
-using System.Xml.Linq;
+using Project.ViewModel.MVVM;
 using Project.Loggers;
 using log4net;
 
@@ -17,13 +12,48 @@ namespace Project.ViewModel
 
         private string _name;
         private string _description;
-        private string _from;
-        private string _to;
-        private string _transport;
-        private double _distance;
-        private double _time;
         private TourViewModel selectedTour;
         public Action? Close { get; set; }
+
+        public string Name
+        {
+            get => _name;
+            set
+            {
+                if (_name != value)
+                {
+                    _name = value;
+                    OnPropertyChanged();
+                }
+            }
+        }
+
+        public string Description
+        {
+            get => _description;
+            set
+            {
+                if (_description != value)
+                {
+                    _description = value;
+                    OnPropertyChanged();
+                }
+            }
+        }
+
+        public ICommand ModifyCommand => new RelayCommand(_ =>
+        {
+            try
+            {
+                selectedTour.Name = this.Name;
+                selectedTour.Description = this.Description;
+                Close?.Invoke();
+            }
+            catch (Exception ex)
+            {
+                log.Error("Exception while modifying the tour.", ex);
+            }
+        }, _ => !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Description));
 
         public ModifyTourViewModel(TourViewModel tour)
         {
@@ -31,12 +61,7 @@ namespace Project.ViewModel
             {
                 selectedTour = tour;
                 _name = selectedTour.Name;
-                _description = selectedTour.TourDescription;
-                _from = selectedTour.From;
-                _to = selectedTour.To;
-                _transport = selectedTour.TransportType;
-                _distance = selectedTour.TourDistance;
-                _time = selectedTour.EstimatedTime;
+                _description = selectedTour.Description;
             }
             catch (Exception ex)
             {

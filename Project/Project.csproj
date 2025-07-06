@@ -21,7 +21,9 @@
 
   <ItemGroup>
     <Compile Remove="CodeFile1.cs" />
+    <Compile Remove="LocalWebServer.cs" />
     <Compile Remove="ViewModel\MVVM\AsyncRelayCommand.cs" />
+    <Compile Remove="WebBrowserHelper.cs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -50,13 +52,16 @@
 
 
   <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
     <PackageReference Include="EmbedIO" Version="3.4.0" />
+    <PackageReference Include="Extended.Wpf.Toolkit" Version="4.7.25104.5739" />
     <PackageReference Include="log4net" Version="3.1.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.6">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3351.48" />
+    <PackageReference Include="Verify.CommunityToolkit.Mvvm" Version="1.1.0" />
   </ItemGroup>
 
 

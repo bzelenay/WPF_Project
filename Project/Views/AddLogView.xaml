@@ -5,6 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Project.Views"
         mc:Ignorable="d"
+        xmlns:toolkit="http://schemas.microsoft.com/winfx/2006/xaml/presentation/toolkit"
+        xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+
         Title="AddLogView" Height="450" Width="800">
     <Grid>
         <Grid>
@@ -43,7 +46,10 @@
                     <ColumnDefinition Width="7*"/>
                 </Grid.ColumnDefinitions>
                 <Label Grid.Column="0" Content="Difficulty" HorizontalAlignment="Left"/>
-                <TextBox Grid.Column="1" Text="{Binding Difficulty, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left"/>
+                <xctk:IntegerUpDown Grid.Column="1"
+        Value="{Binding Difficulty, UpdateSourceTrigger=PropertyChanged}"
+        Minimum="0" Maximum="10"
+        Width="160" Padding="1" Margin="5,5,10,5" HorizontalAlignment="Left"/>
             </Grid>
             <Grid Grid.Row="3" Grid.Column="0" MaxHeight="30">
                 <Grid.ColumnDefinitions>
@@ -51,7 +57,10 @@
                     <ColumnDefinition Width="7*"/>
                 </Grid.ColumnDefinitions>
                 <Label Grid.Column="0" Content="Distance" HorizontalAlignment="Left"/>
-                <TextBox Grid.Column="1" Text="{Binding Distance, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
+                <xctk:DoubleUpDown Grid.Column="1"
+        Value="{Binding Distance, UpdateSourceTrigger=PropertyChanged}"
+        Minimum="0" Maximum="10000"
+        Width="160" Padding="1" Margin="5,5,10,5" HorizontalAlignment="Left"/>
             </Grid>
             <Grid Grid.Row="4" Grid.Column="0" MaxHeight="30">
                 <Grid.ColumnDefinitions>
@@ -59,7 +68,10 @@
                     <ColumnDefinition Width="7*"/>
                 </Grid.ColumnDefinitions>
                 <Label Grid.Column="0" Content="Total Time" HorizontalAlignment="Left"/>
-                <TextBox Grid.Column="1" Text="{Binding TotalTime, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
+                <xctk:DoubleUpDown Grid.Column="1"
+        Value="{Binding TotalTime, UpdateSourceTrigger=PropertyChanged}"
+        Minimum="0" Maximum="10000"
+        Width="160" Padding="1" Margin="5,5,10,5" HorizontalAlignment="Left"/>
             </Grid>
             <Grid Grid.Row="5" Grid.Column="0" MaxHeight="30">
                 <Grid.ColumnDefinitions>
@@ -67,8 +79,12 @@
                     <ColumnDefinition Width="7*"/>
                 </Grid.ColumnDefinitions>
                 <Label Grid.Column="0" Content="Rating" HorizontalAlignment="Left"/>
-                <TextBox Grid.Column="1" Text="{Binding Rating, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
+                <xctk:IntegerUpDown Grid.Column="1"
+        Value="{Binding Rating, UpdateSourceTrigger=PropertyChanged}"
+        Minimum="0" Maximum="10"
+        Width="160" Padding="1" Margin="5,5,10,5" HorizontalAlignment="Left"/>
             </Grid>
+
             <Grid Grid.Row="6" Grid.Column="0" MaxHeight="30">
                 <Button Command="{Binding AddCommand}" Width="50" Height="20" 
          HorizontalAlignment="Left" Grid.Column="0">Add</Button>

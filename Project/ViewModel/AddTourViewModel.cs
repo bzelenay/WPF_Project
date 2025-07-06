@@ -24,7 +24,7 @@ namespace Project.ViewModel
 
         public AddTourViewModel()
         {
-            log = Logger.GetLogger(typeof(AddTourViewModel)); // ✅ instance logger
+            log = Logger.GetLogger(typeof(AddTourViewModel)); 
 
             _name = string.Empty;
             _description = string.Empty;

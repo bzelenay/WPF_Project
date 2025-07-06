@@ -9,7 +9,7 @@
         xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
 
         mc:Ignorable="d"
-        Title="MainWindow" Height="500" Width="900" MinHeight="450" MinWidth="800">
+        Title="MainWindow" Height="700" Width="1200" MinHeight="500" MinWidth="900">
     <Window.Resources>
         <local:StringToImageSourceConverter x:Key="StringToImageSourceConverter" />
     </Window.Resources>
@@ -91,7 +91,7 @@
                                 <TextBlock Text="{Binding SelectedTour.TransportType}" Margin="0,0,0,5"/>
 
                                 <Label Content="Distance (km):" FontWeight="Bold"/>
-                                <TextBlock Text="{Binding SelectedTour.TourDistance}" Margin="0,0,0,5"/>
+                                <TextBlock Text="{Binding SelectedTour.Distance}" Margin="0,0,0,5"/>
 
                             </StackPanel>
                             <StackPanel Margin="10">
@@ -99,7 +99,7 @@
                                 <TextBlock Text="{Binding SelectedTour.EstimatedTime}" Margin="0,0,0,5"/>
 
                                 <Label Content="Description:" FontWeight="Bold"/>
-                                <TextBlock Text="{Binding SelectedTour.TourDescription}" TextWrapping="Wrap" Margin="0,0,0,10"/>
+                                <TextBlock Text="{Binding SelectedTour.Description}" TextWrapping="Wrap" Margin="0,0,0,10"/>
                             </StackPanel>
                         </StackPanel>
                     </StackPanel>
@@ -121,7 +121,7 @@
                             <DataGridTextColumn Header="Date/Time" Binding="{Binding DateTime, StringFormat=g}" Width="*"/>
                             <DataGridTextColumn Header="Comment" Binding="{Binding Comment}" Width="*"/>
                             <DataGridTextColumn Header="Difficulty" Binding="{Binding Difficulty}" Width="*"/>
-                            <DataGridTextColumn Header="Total Distance (km)" Binding="{Binding TotalDistance}" Width="*"/>
+                            <DataGridTextColumn Header="Total Distance (km)" Binding="{Binding Distance}" Width="*"/>
                             <DataGridTextColumn Header="Total Time" Binding="{Binding TotalTime}" Width="*"/>
                             <DataGridTextColumn Header="Rating" Binding="{Binding Rating}" Width="*"/>
                         </DataGrid.Columns>

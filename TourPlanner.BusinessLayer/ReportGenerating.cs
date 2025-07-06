@@ -112,7 +112,7 @@ namespace TourPlanner.BusinessLayer
                 table.AddCell(l.DateTime);
                 table.AddCell(l.Comment);
                 table.AddCell(l.TotalTime.ToString());
-                table.AddCell(l.TotalDistance.ToString());
+                table.AddCell(l.Distance.ToString());
                 table.AddCell(l.Rating.ToString());
                 table.AddCell(l.Difficulty.ToString());
             }

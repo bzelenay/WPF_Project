@@ -19,11 +19,12 @@
 </head>
 <body>
     <div id="map"></div>
-
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
     <script src="directions.js"></script>
     <script>
-        
+
         var markerIcon = new L.Icon({
             iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
             iconSize: [25, 41],
@@ -52,7 +53,7 @@
             }
         }).addTo(map);
 
-        
+
         try {
             var coordinates = directions.features?.[0]?.geometry?.coordinates;
             if (coordinates && coordinates.length >= 2) {
@@ -66,6 +67,18 @@
                 L.marker([endCoord[1], endCoord[0]], { icon: markerIcon })
                     .addTo(map)
                     .bindPopup("End");
+
+                   // this could would be part of Image creation of the map
+                //setTimeout(function () {
+                //    leafletImage(map, function (err, canvas) {
+                //        if (!err) {
+                //            var imgData = canvas.toDataURL();
+                //            if (window.chrome && window.chrome.webview) {
+                //                window.chrome.webview.postMessage(imgData);
+                //            }
+                //        }
+                //    });
+                //}, 1000);
             }
         } catch (e) {
             console.warn("Could not add start/end markers:", e);

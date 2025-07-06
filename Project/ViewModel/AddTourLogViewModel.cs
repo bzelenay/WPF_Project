@@ -46,7 +46,7 @@ namespace Project.ViewModel
                     DateTime = this.DateTime,
                     Comment = this.Comment,
                     Difficulty = this.Difficulty,
-                    TotalDistance = this.TotalDistance,
+                    Distance = this.Distance,
                     TotalTime = this.TotalTime,
                     Rating = this.Rating
                 };
@@ -87,7 +87,7 @@ namespace Project.ViewModel
                 OnPropertyChanged();
             }
         }
-        public double TotalDistance
+        public double Distance
         {
             get => _distance;
             set

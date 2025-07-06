@@ -23,9 +23,6 @@ namespace Project
             var logRepo = LogManager.GetRepository(Assembly.GetEntryAssembly());
             XmlConfigurator.Configure(logRepo, new FileInfo("log4net.config"));
 
-            var mapFolder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "MapAssets");
-            Project.Helpers.MinimalWebServer.Start(mapFolder, 9696);
-
         }
 
     }
