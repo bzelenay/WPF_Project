@@ -1,5 +1,8 @@
 using Project.ViewModel;
 using Project.Loggers;
+using Project;
+using Project.Models;
+using TourPlanner.Db;
 
 
 namespace ProjectTests
@@ -225,6 +228,88 @@ namespace ProjectTests
             bool canExecute = mainViewModel.AddCommand.CanExecute(null);
 
             Assert.That(canExecute, Is.EqualTo(false));
+
+        }
+        [Test]
+        public void GenerateLargeReportAlwaysPossible()
+        {
+            var logger = Logger.GetLogger(typeof(MainViewModel));
+            MainViewModel mainViewModel = new MainViewModel(logger);
+            mainViewModel.SelectedTour = null;
+
+            bool canExecute = mainViewModel.ReportAllTourCommand.CanExecute(null);
+
+            Assert.That(canExecute, Is.EqualTo(true));
+        }
+
+        [Test]
+        public void AddTourAlwaysPossible()
+        {
+            var logger = Logger.GetLogger(typeof(MainViewModel));
+            MainViewModel mainViewModel = new MainViewModel(logger);
+            mainViewModel.SelectedTour = null;
+
+            bool canExecute = mainViewModel.AddTourCommand.CanExecute(null);
+
+            Assert.That(canExecute, Is.EqualTo(true));
+        }
+
+        [Test]
+        public void AddTourlogAlwaysPossible()
+        {
+            Project.Models.Tour tour = new();
+            TourViewModel model = new TourViewModel(tour);
+            model.SelectedLog = null;
+
+            bool canExecute = model.AddLogCommand.CanExecute(null);
+
+            Assert.That(canExecute, Is.EqualTo(true));
+        }
+
+        [Test]
+        public void DeleteTourlogNotPossible()
+        {
+            Project.Models.Tour tour = new();
+            TourViewModel model = new TourViewModel(tour);
+            model.SelectedLog = null;
+
+            bool canExecute = model.DeleteLogCommand.CanExecute(null);
+
+            Assert.That(canExecute, Is.EqualTo(false));
+        }
+
+        [Test]
+        public void GetAllToursIsList()
+        {
+            Config configuration = new Config();
+            Repository repo = new Repository(configuration);
+
+            var hopefully_list = repo.GetAllTours();
+
+            Assert.That(hopefully_list is List<Tour>, Is.EqualTo(true));
+        }
+
+        [Test]
+        public void GetAllTourlogsIsList()
+        {
+            Config configuration = new Config();
+            Repository repo = new Repository(configuration);
+
+            var hopefully_list = repo.GetAllTourLogs(0);
+
+            Assert.That(hopefully_list is List<TourLog>, Is.EqualTo(true));
+        }
+        [Test]
+        public void TransportTypesShouldContainAtLeast()
+        {
+            AddTourViewModel mainViewModel = new AddTourViewModel();
+
+            bool containscar = mainViewModel.TransportTypes.Contains("driving-car");
+            bool containscyclingm = mainViewModel.TransportTypes.Contains("cycling-mountain");
+            bool containscyclingr = mainViewModel.TransportTypes.Contains("cycling-road");
+            bool containsfoot = mainViewModel.TransportTypes.Contains("foot-hiking");
+
+            Assert.That(containscar && containscyclingm && containscyclingr && containsfoot, Is.EqualTo(true));
 
         }
     }
