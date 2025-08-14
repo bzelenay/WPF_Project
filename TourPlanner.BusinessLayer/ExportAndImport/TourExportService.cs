@@ -11,9 +11,9 @@ namespace TourPlanner.BusinessLayer.ExportAndImport
 {
     public class TourExportService : ITourExportService
     {
-        private readonly IRepository _tourRepository;
+        private readonly Repository _tourRepository;
 
-        public TourExportService(IRepository tourRepository)
+        public TourExportService(Repository tourRepository)
         {
             _tourRepository = tourRepository;
         }

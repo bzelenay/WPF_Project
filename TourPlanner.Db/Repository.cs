@@ -11,7 +11,7 @@ using Project.Models;
 
 namespace TourPlanner.Db
 {
-    public class Repository : IRepository
+    public class Repository
     {
         private readonly Config _configuration;
         private TourDbContext context;

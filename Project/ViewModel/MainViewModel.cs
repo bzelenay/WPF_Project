@@ -19,7 +19,7 @@ namespace Project.ViewModel
     {
         private readonly ILog log;
         private readonly ITourExportService _tourExportService;
-        private readonly IRepository _repository;
+        private readonly Repository _repository;
 
         public ObservableCollection<TourViewModel> Tours { get; set; }
 
