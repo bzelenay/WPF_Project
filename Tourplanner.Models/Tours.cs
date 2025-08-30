@@ -20,8 +20,8 @@ namespace Project.Models
         public double Distance { get; set; } = 0;
         public double EstimatedTime { get; set; } = 0;
         public string ImagePath { get; set; } = "";
-        public double? Popularity { get; set; }
-        public double? ChildFriendliness { get; set; }
+        public double? Popularity { get; set; } = 0;
+        public double? ChildFriendliness { get; set; } = 0;
 
         public string? DirectionsJson { get; set; }
 

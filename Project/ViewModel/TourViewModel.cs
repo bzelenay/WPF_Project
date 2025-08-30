@@ -79,5 +79,7 @@ namespace Project.ViewModel
         public double Distance { get => _tour.Distance; set { _tour.Distance = value; OnPropertyChanged(); } }
         public double EstimatedTime { get => _tour.EstimatedTime; set { _tour.EstimatedTime = value; OnPropertyChanged(); } }
         public string DirectionsJson { get => _tour.DirectionsJson; set { _tour.DirectionsJson = value; OnPropertyChanged(); } }
+        public double Popularity { get => (double)_tour.Popularity; set { _tour.Popularity = value; OnPropertyChanged(); } }
+        public double ChildFriendliness { get => (double)_tour.ChildFriendliness; set { _tour.ChildFriendliness = value; OnPropertyChanged(); } }
     }
 }

@@ -16,6 +16,7 @@ using iText.Layout.Properties;
 using Project.Models;
 using iText.Bouncycastleconnector;
 using System.Diagnostics;
+using System.Linq;
 
 namespace TourPlanner.BusinessLayer
 {
@@ -37,25 +38,19 @@ namespace TourPlanner.BusinessLayer
             document.Add(new Paragraph(" ").SetFont(font)).SetFontSize(18);
             document.Add(new Paragraph(" ").SetFont(font)).SetFontSize(18);
 
-            Table table = new Table(UnitValue.CreatePercentArray(7)).UseAllAvailableWidth();
+            Table table = new Table(UnitValue.CreatePercentArray(4)).UseAllAvailableWidth();
             table.AddHeaderCell(new Cell().Add(new Paragraph("Name")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("Description")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("From")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("To")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("Transport Type")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("Distance")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
-            table.AddHeaderCell(new Cell().Add(new Paragraph("Estimated Time")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
+            table.AddHeaderCell(new Cell().Add(new Paragraph("Average Time")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
+            table.AddHeaderCell(new Cell().Add(new Paragraph("Average Distance")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
+            table.AddHeaderCell(new Cell().Add(new Paragraph("Average Rating")).SetBackgroundColor(ColorConstants.LIGHT_GRAY));
             table.SetFontSize(14).SetBackgroundColor(ColorConstants.WHITE);
 
             foreach (Tour tour in tours)
             {
                 table.AddCell(tour.Name);
-                table.AddCell(tour.Description);
-                table.AddCell(tour.From);
-                table.AddCell(tour.To);
-                table.AddCell(tour.TransportType);
-                table.AddCell(tour.Distance.ToString());
-                table.AddCell(tour.EstimatedTime.ToString());
+                table.AddCell((tour.Logs.Sum(item => item.TotalTime)/tour.Logs.Count).ToString());
+                table.AddCell((tour.Logs.Sum(item => item.Distance)/tour.Logs.Count).ToString());
+                table.AddCell(((double)tour.Logs.Sum(item => item.Rating)/tour.Logs.Count).ToString());
             }
             document.Add(table);
             document.Close();
@@ -90,7 +85,9 @@ namespace TourPlanner.BusinessLayer
                     .Add(new ListItem($"To: {tour.To}"))
                     .Add(new ListItem($"Transport Type: {tour.TransportType}"))
                     .Add(new ListItem($"Distance: {tour.Distance}"))
-                    .Add(new ListItem($"Estimated Time: {tour.EstimatedTime}"));
+                    .Add(new ListItem($"Estimated Time: {tour.EstimatedTime}"))
+                    .Add(new ListItem($"Popularity: {tour.Popularity}"))
+                    .Add(new ListItem($"Child Friendliness: {tour.ChildFriendliness}"));
             document.Add(list);
 
             document.Add(new Paragraph(" ").SetFont(font)).SetFontSize(18);
