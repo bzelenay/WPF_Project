@@ -24,9 +24,11 @@ namespace Project.ViewModel
         private double _totalTime;
         private int _rating;
         private int id;
+        private TourViewModel tvm { get; set; }
 
-        public AddTourLogViewModel(ObservableCollection<TourLog> tour, int Id)
+        public AddTourLogViewModel(ObservableCollection<TourLog> tour, int Id, TourViewModel tourviewmodel)
         {
+            tvm = tourviewmodel;
             this.tour = tour;
             _dateTime = string.Empty;
             _comment = string.Empty;
@@ -52,6 +54,7 @@ namespace Project.ViewModel
                 };
                 tour.Add(log);
                 App.repo.AddTourLog(log, id);
+                ToursOC.UpdateObservable(tvm);
                 Close?.Invoke();
             }
             catch (Exception ex)

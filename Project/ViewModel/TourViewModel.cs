@@ -37,7 +37,7 @@ namespace Project.ViewModel
         {
             try
             {
-                var dialg = new AddLogView(Logs, _tour.Id);
+                var dialg = new AddLogView(Logs, _tour.Id, this);
                 dialg.ShowDialog();
             }
             catch (Exception ex)
@@ -55,6 +55,7 @@ namespace Project.ViewModel
                     App.repo.RemoveTourLog(SelectedLog);
                     _tour.Logs.Remove(SelectedLog);
                     Logs.Remove(SelectedLog);
+                    ToursOC.UpdateObservable(this);
                     SelectedLog = null;
                 }
             }

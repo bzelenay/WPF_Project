@@ -172,7 +172,7 @@ namespace ProjectTests
             AddTourLogViewModel mainViewModel = new AddTourLogViewModel(new System.Collections.ObjectModel.ObservableCollection<Project.Models.TourLog>
             {
                 new ()
-            }, 0);
+            }, 0, null);
             mainViewModel.DateTime = "12.12.2025";
             mainViewModel.Comment = "something";
             mainViewModel.TotalTime = 12;
@@ -188,7 +188,7 @@ namespace ProjectTests
             AddTourLogViewModel mainViewModel = new AddTourLogViewModel(new System.Collections.ObjectModel.ObservableCollection<Project.Models.TourLog>
             {
                 new ()
-            }, 0);
+            }, 0, null);
             mainViewModel.DateTime = string.Empty;
             mainViewModel.Comment = "something";
             mainViewModel.TotalTime = 12;
@@ -204,7 +204,7 @@ namespace ProjectTests
             AddTourLogViewModel mainViewModel = new AddTourLogViewModel(new System.Collections.ObjectModel.ObservableCollection<Project.Models.TourLog>
             {
                 new ()
-            }, 0);
+            }, 0, null);
             mainViewModel.DateTime = "12.12.2025";
             mainViewModel.Comment = string.Empty;
             mainViewModel.TotalTime = 12;
@@ -220,7 +220,7 @@ namespace ProjectTests
             AddTourLogViewModel mainViewModel = new AddTourLogViewModel(new System.Collections.ObjectModel.ObservableCollection<Project.Models.TourLog>
             {
                 new ()
-            }, 0);
+            }, 0, null);
             mainViewModel.DateTime = "12.12.2025";
             mainViewModel.Comment = "something";
             mainViewModel.TotalTime = 0;
