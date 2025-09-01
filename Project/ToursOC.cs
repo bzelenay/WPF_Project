@@ -41,6 +41,8 @@ namespace Project
                     tour.ChildFriendliness = 0;
                 else if ((tour.Logs.Sum(item => item.TotalTime) / tour.Logs.Count) >= 7)
                     tour.ChildFriendliness = 0;
+                else if (tour.Logs.Count == 0)
+                    tour.ChildFriendliness = 0;
                 else
                     tour.ChildFriendliness = 10.0 - ((tour.Logs.Sum(item => item.Difficulty) / (double)tour.Logs.Count));
 
@@ -67,6 +69,8 @@ namespace Project
                 if ((tour.Logs.Sum(item => item.Distance) / tour.Logs.Count) >= 16)
                     tour.ChildFriendliness = 0;
                 else if ((tour.Logs.Sum(item => item.TotalTime) / tour.Logs.Count) >= 7)
+                    tour.ChildFriendliness = 0;
+                else if(tour.Logs.Count == 0)
                     tour.ChildFriendliness = 0;
                 else
                     tour.ChildFriendliness = 10.0 - ((tour.Logs.Sum(item => item.Difficulty) / (double)tour.Logs.Count));

@@ -14,6 +14,8 @@
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="1*"/>
@@ -34,6 +36,34 @@
             </Grid.ColumnDefinitions>
             <Label Grid.Column="0" Content="Tour Description" HorizontalAlignment="Left" VerticalAlignment="Center"/>
             <TextBox Grid.Column="1" Text="{Binding Description, UpdateSourceTrigger=PropertyChanged}" Height="70" Width="300" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" TextWrapping="Wrap"/>
+        </Grid>
+        <Grid Grid.Row="2" Grid.Column="0" MaxHeight="30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="7*"/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0" Content="From" HorizontalAlignment="Left"/>
+            <TextBox Grid.Column="1" Text="{Binding From, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left"/>
+        </Grid>
+        <Grid Grid.Row="3" Grid.Column="0" MaxHeight="30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="7*"/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0" Content="To" HorizontalAlignment="Left"/>
+            <TextBox Grid.Column="1" Text="{Binding To, UpdateSourceTrigger=PropertyChanged}" Width="160" Padding="2" Margin="5,5,10,5" HorizontalAlignment="Left" />
+        </Grid>
+        <Grid Grid.Row="4" Grid.Column="0" MaxHeight="30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="7*"/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0" Content="Transport Type" HorizontalAlignment="Left"/>
+            <ComboBox Grid.Column="1"
+           ItemsSource="{Binding TransportTypes}"
+           SelectedItem="{Binding Transport, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+           Width="160" Padding="2" Margin="5,5,10,5"
+           HorizontalAlignment="Left" />
         </Grid>
         <Grid Grid.Row="7" Grid.Column="0" MaxHeight="30">
             <Button Command="{Binding ModifyCommand}" Width="50" Height="20" 
