@@ -44,7 +44,19 @@ namespace Project.ViewModel
             {
                 log.Error("Exception while opening AddLogView dialog.", ex);
             }
-        });
+        }, _ => SelectedLog != null);
+        public ICommand ModifyLogCommand => new RelayCommand(_ =>
+        {
+            try
+            {
+                var dialg = new ModifyTourLogView(Logs, _tour.Id, this, SelectedLog);
+                dialg.ShowDialog();
+            }
+            catch (Exception ex)
+            {
+                log.Error("Exception while opening AddLogView dialog.", ex);
+            }
+        }, _ => SelectedLog != null);
 
         private void DeleteSelectedLog()
         {

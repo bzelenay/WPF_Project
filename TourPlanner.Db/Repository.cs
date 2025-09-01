@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -97,6 +98,19 @@ namespace TourPlanner.Db
             f.Distance = tour.Distance;
             f.EstimatedTime = tour.EstimatedTime;
             f.DirectionsJson = tour.DirectionsJson;
+            context.SaveChanges();
+        }
+
+        public void UpdateTourLog(TourLog tourlog, int id)
+        {
+            var f = GetAllTourLogs(id);
+            var l = f.Single(m => m.Id == tourlog.Id);
+            l.DateTime = tourlog.DateTime;
+            l.Comment = tourlog.Comment;
+            l.Difficulty = tourlog.Difficulty;
+            l.Distance = tourlog.Distance;
+            l.TotalTime = tourlog.TotalTime;
+            l.Rating = tourlog.Rating;
             context.SaveChanges();
         }
 

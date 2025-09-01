@@ -144,7 +144,8 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
-                <Label Grid.Column="1" Content="Modify by Doubleclick" FontStyle="Italic"/>
+                <Button Command="{Binding SelectedTour.ModifyLogCommand}" Width="25" Height="20" 
+        VerticalAlignment="Top" Grid.Column="1">...</Button>
                 <Button Command="{Binding SelectedTour.AddLogCommand}" Width="25" Height="20" 
                         VerticalAlignment="Top" Grid.Column="2">+</Button>
                 <Button Command="{Binding SelectedTour.DeleteLogCommand}" Width="25" Height="20" 
