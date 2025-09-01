@@ -255,7 +255,7 @@ namespace ProjectTests
         }
 
         [Test]
-        public void AddTourlogAlwaysPossible()
+        public void AddTourlogNotAlwaysPossible()
         {
             Project.Models.Tour tour = new();
             TourViewModel model = new TourViewModel(tour);

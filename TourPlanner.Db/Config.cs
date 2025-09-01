@@ -14,7 +14,7 @@ namespace TourPlanner.Db
         {
             IConfiguration config = new ConfigurationBuilder()
             .SetBasePath(Directory.GetParent(Environment.CurrentDirectory).Parent.Parent.Parent.FullName)
-            .AddJsonFile(".\\TourPlanner.Db\\configuration.json")
+            .AddJsonFile(".\\TourPlanner.Db\\appsettings.json")
             .Build();
 
             BaseConnectionString = config["BaseConnectionString"];

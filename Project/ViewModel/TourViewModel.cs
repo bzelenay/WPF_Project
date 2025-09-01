@@ -44,7 +44,7 @@ namespace Project.ViewModel
             {
                 log.Error("Exception while opening AddLogView dialog.", ex);
             }
-        }, _ => SelectedLog != null);
+        });
         public ICommand ModifyLogCommand => new RelayCommand(_ =>
         {
             try
